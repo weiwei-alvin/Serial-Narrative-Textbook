@@ -51,7 +51,7 @@ updated: 2026-12-08
 | P-008 | 跨冊敘事結構：第一冊階段性收束、第二冊承接主線並完成結局 | 章程 §5（「既有設計提案」） | 沿用提案 | 階段 2 主線設計 | 階段 2 | 待決策 |
 | P-009 | 採用 `Agent-Roles.md` 的角色分工及 `所序文檔.md` 的 AI 平台指派 | T-001 | AI 建議：先採用角色定義，平台指派逐工單確認 | 工單派發、審查分工 | 否 | 待決策 |
 | P-010 | 技能路由已交付；追加安裝及 Custom 是否開發 | T-001、skills/SKILL-ROUTING.md | 現有 74 套件可依路由使用，另開工單決定新增項目 | 教材工單 | 僅阻擋需新增技能的步驟 | 部分已執行，開發待決策 |
-| P-011 | 是否初始化 Git；正式成品（`outputs/`）是否入版控；學生原始資料私有資料夾約定（建議 `08_Pilot-Teaching/_private/`） | T-001（專案目前非 Git repo） | AI 建議：初始化 Git 並採用現行 `.gitignore`；成品以發行版本另存 | 版本追溯、資料保護 | 否 | 待決策 |
+| P-011 | 是否初始化 Git；正式成品（`outputs/`）是否入版控；學生原始資料私有資料夾約定（建議 `08_Pilot-Teaching/_private/`） | T-001 | **已執行（2026-12-08）**：`git init` 完成，初始提交 `7758f0f`；`.gitignore` 已生效（排除機密、學生私有資料、AI 快取、生成產物）；`outputs/` 是否入版控與正式版本標記策略待主責者確認 | 版本追溯、資料保護 | 否 | **部分完成（Git 初始化已執行，成品策略待確認）** |
 | P-012 | 英文拼寫變體（美式／英式）、中英語法術語表 | `AGENTS.md` §7 | 無 | 全部教材與解答 | 樣章前 | 待決策 |
 | P-013 | `Roadmap.md`（目前空白）與 `plan.md` 的分工：合併、刪除或另作高層時程 | T-001 | AI 建議：保留 `plan.md` 為唯一執行計畫，Roadmap 只放里程碑摘要 | 文件重複 | 否 | 待決策 |
 | P-014 | `結構圖.md` 規劃但尚未建立的治理檔案（`Milestones.md`、`Requirements.md`、`tickets/`）是否建立及時機 | T-001 | AI 建議：工單量增加後再建 `tickets/`；其餘待需要時建立 | 治理完整度 | 否 | 待決策 |
@@ -75,6 +75,8 @@ updated: 2026-12-08
 | 2026-12-07 | T-001 | 建立本文件；整理 D-001～D-006 自既有文件，登錄 P-001～P-014、V-001～V-006。未新增任何已確立決策 | 使用者 T-001 工單指示 |
 | 2026-12-07 | T-001 後續 | 主責者提供 `Book-01-Curriculum.md`：關閉 `V-001`，`V-002` 部分驗證；D-003、D-004 補上核對結果；依該檔「已確立的教材設計原則」新增 D-007～D-009，書名列為暫定 D-010 | 主責者提供的課程檔 |
 | 2026-12-08 | G-002 / G-006 | 關閉 `V-004`（74 套技能完整安裝）、更新 `V-006`（Codex CLI 專案讀檔與路由測試通過）、新增 `V-007`（doc-coauthoring 授權缺口） | T-001 實測結果、`Progress.md` §5.1、`Acceptance-Criteria.md`、`skills/SKILL-REGISTRY.md` |
+| 2026-12-08 | G-003 / G-004 / G-008 | 更新 `P-007` 路徑一致性（README、章程、計畫、AGENTS、CLAUDE 統一指向編號資料夾）；`P-011` Git 初始化完成 | `git init`、`7758f0f`、`.gitignore` 生效 |
+| 2026-12-08 | RM-001～RM-008 | Phase 2.1 研究修正階段完成：八份修正報告（RM-001～RM-008）交付 `01_Research/remediation/`；依 RV-001～RV-008 審查結果逐項修正，包含書目修正、因果降級、參數標記、固定門檻撤回、Evidence-to-Design Matrix 補建、評量邏輯修正、來源分級與定位修正 | `01_Research/remediation/RM-001-Remediation.md` 至 `RM-008-Remediation.md`、`Progress.md`、`RV-001`～`RV-008` |
 
 ## T-001 執行註記（2026-12-07）
 
@@ -85,3 +87,14 @@ P-010 的任務對照已交付於 skills/SKILL-ROUTING.md；Custom 開發及新�
 - `V-004` 已關閉：74 套技能完整安裝，詳細來源見 `skills/SKILL-REGISTRY.md`；早期抽查 11 項僅找到 3 項係因抽查時機早於安裝完成。
 - `V-006` 部分驗證：Codex CLI 完成專案讀檔與技能路由探索測試；Claude 同步通過；Gemini 受帳戶資格阻擋模型測試（非工具本身問題）。
 - `V-007` 新增：`doc-coauthoring`（anthropics/skills · c82f95bc）套件無 LICENSE 檔案，授權未確認；確認前不得納入正式商業出版工作流。
+
+## RM-001～RM-008 修正完成註記（2026-12-08）
+
+- **RM-001（R-001）**：Ellis (2005) 歸因修正為單一作者 Rod Ellis；English Grammar Profile 官方網址統一；補充 VanPatten Input Processing 與 Lee & Huang (2008) VIE 認知競爭反面觀點；十步驟教學流程標記 Design Hypothesis。
+- **RM-002（R-002）**：全面駁回基於錯誤目錄的 32 章分析與排序建議；保留 CGEL、LGSWE、OMEG、Pienemann、Goldschneider & DeKeyser、EGP 等 6 筆核心語言學理論；排除 30 筆低可信度來源；五大句型邊界擴充（Verb Valency、SVA/SVOA）與語域辨識系統性引入標記為 Design Hypothesis。
+- **RM-003（R-003）**：三種讀者定位選項（甲/乙/丙）完整保留待主責者決策（P-002）；N+0 詞彙負荷、MLT/子句密度遞進、三維度先備診斷門檻均標記 Design Hypothesis；CEEC 詞彙表對齊列入開放問題待決。
+- **RM-004（R-004）**：重建 10 筆核心 APA 7 References（RM4-E1～E10，含新增 Harp & Mayer 1998 Seductive Details 反面證據）；剔除 75 筆低可信度來源；補充 Seductive Details、認知競爭、學習者偏好 3 項反面證據；杏仁核→長期記憶、LLPSI/TPRS 優越性宣稱降級為 Design Hypothesis/Rejected；確認敘事內化任務對齊中譯英核心輸出（D-002）。
+- **RM-005（R-005）**：七階段翻譯任務保留標記 Design Hypothesis；四維度合理譯法判定原則逐項確認對齊 D-009；明確記錄翻譯遷移至無提示自主寫作的直接證據缺口；錯誤分類草案標記「待語料確認」。
+- **RM-006（R-006）**：R-001 十步驟與 R-006 九步驟整合為單一 9 步驟核心流程（R-001 第 10 步驟併入修訂環節）；L1–L8 明確區分直接證據（L1、L2、L5、L6、L8）與間接證據（L3、L4、L7）；錯例比例、間隔排程、交錯時機、負荷上限標記 Design Hypothesis；RM-001 依賴已滿足。
+- **RM-007（R-007）**：撤回所有固定權重（30/20/30/15/5）、90% SOC、75–80% 門檻、40 天常數、ATA 17 錯點——全部標記 Rejected/Contradicted/Partially Verified，改列 P-005 待決；修正 Brown (1973) L1→L2 跨語境誤用、ATA 職業標準外推、Cizek & Bunch 書籤法適用性過當；補建 Evidence-to-Design Matrix (E1–E7) 與 APA 7 References（12 筆，Brown 標記 Contradicted）；依 D-009 修正評量邏輯：逃避現象不判定為文法錯誤，Treatable/Untreatable 回饋差異化。
+- **RM-008（R-008）**：Huffman 年份誤植修正（2021→2014，OpenAlex 核實）；Oxford Impact 出版商自評與獨立實證分開標記 Partially Verified；109 筆來源分級（核心教材 Partially Verified、實證 Verified、部落格/商業站 Unverified）；定位修正為 Design Patterns 而非學習成效因果證據；保留市場空白整合洞見、7 項 Design Patterns、著作權紅線（100% 原創）。
