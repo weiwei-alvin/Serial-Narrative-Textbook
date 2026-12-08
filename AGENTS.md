@@ -28,12 +28,12 @@
 
 本文件規範 agent 的工作方法，不取代課程、故事或評量的內容基準。文件互相衝突時，指出衝突及影響，依已確立決策處理；無法判定者記入 `Decision-Log.md` 的待決策事項，不得自行覆寫或定案。
 
-### 2.2 核心文件清單（已核准 Baseline v1.0，凍結不得擴張）
+### 2.2 核心文件清單（已核准 Baseline v1.0 §2，凍結不得擴張）
 
-專案核心文件限定為以下 35 份，嚴禁新增或刪減；新增需經主責者書面審批並記入 `Decision-Log.md`。
+專案核心文件限定為 **35 份**（詳細清單見 `Project-Documentation-Baseline.md` §2），嚴禁新增或刪減；新增需經主責者書面審批並記入 `Decision-Log.md`。此處不再平行維護完整清單，僅列出類別與關鍵文件；完整 35 份清單以 Baseline §2 為唯一權威來源。
 
-| 類別 | 文件 | 路徑 | 狀態 |
-|------|------|------|------|
+| 類別 | 關鍵文件 | 路徑 | 狀態 |
+|------|----------|------|------|
 | 治理 | 專案章程 | `00_Governance/Project-Charter.md` | v0.1 草案待確認 |
 | 治理 | 執行計畫 | `00_Governance/plan.md` | 已核准 |
 | 治理 | 決策紀錄 | `00_Governance/Decision-Log.md` | 持續更新 |
@@ -44,15 +44,15 @@
 | 治理 | 專案總綱 | `README.md` | 已核准 |
 | 課程 | 第一冊課程基準 | `02_Curriculum/Book-01-Curriculum.md` | 現行基準 |
 | 課程 | 第二冊課程基準 | `02_Curriculum/Book-02-Curriculum.md` | 待建立 |
-| 課程 | 學習設計規格 | `04_Instructional-Design/Learning-Design.md` | 待建立 |
-| 課程 | 章節模板 | `04_Instructional-Design/Chapter-Template.md` | 待建立 |
+| 課程 | 學習設計規格 | `04_Instructional-Design/Instructional-Design-Framework.md` | 待建立 |
+| 課程 | 章節模板 | `templates/Chapter-Template.md` | 待建立 |
 | 敘事 | 故事設定 | `03_Narrative/Story-Bible.md` | 待建立 |
 | 敘事 | 劇情大綱 | `03_Narrative/Plot-Outline.md` | 待建立 |
-| 敘事 | 章節對照表 | `03_Narrative/Chapter-Story-Mapping.md` | 待建立 |
-| 教材 | 第一冊 32 章學生版 | `05_Book-01/chapters/B01-C01.md` 至 `B01-C32.md` | 待製作 |
-| 教材 | 第一冊 32 章教師版 | `05_Book-01/answer-keys/B01-C01-Answers.md` 至 `B01-C32-Answers.md` | 待製作 |
-| 教材 | 第二冊學生版 | `06_Book-02/chapters/` | 待製作 |
-| 教材 | 第二冊教師版 | `06_Book-02/answer-keys/` | 待製作 |
+| 敘事 | 章節對照表 | `03_Narrative/Chapter-Story-Mapping.csv` | 待建立 |
+| 教材 | 第一冊 32 章學生版 | `05_Book-01/Part-*/B01-CXX.md` | 待製作 |
+| 教材 | 第一冊 32 章教師版 | `05_Book-01/Part-*/B01-CXX-Answers.md` | 待製作 |
+| 教材 | 第二冊學生版 | `06_Book-02/parts/B02-CXX.md` | 待製作 |
+| 教材 | 第二冊教師版 | `06_Book-02/parts/B02-CXX-Answers.md` | 待製作 |
 | 研究 | 研究協定 | `01_Research/Research-Protocol.md` | 已核准 |
 | 研究 | 8 份研究報告 | `01_Research/reports/R-001.md` 至 `R-008.md` | 已完成 |
 | 研究 | 8 份審查報告 | `01_Research/reviews/RV-001.md` 至 `RV-008.md` | 已完成 |
@@ -60,10 +60,10 @@
 | 研究 | 證據矩陣 | `01_Research/evidence/Evidence-Matrix.csv` | 待建立 (RS-001) |
 | 研究 | 統一書目 | `01_Research/evidence/Bibliography.bib` | 待建立 (RS-002) |
 | 研究 | 研究綜整 | `01_Research/synthesis/Research-Synthesis.md` | 待建立 (RS-003) |
-| 品質 | 審查紀錄 | `07_Quality-Assurance/` | 待建立 |
-| 出版 | 正式成品 | `outputs/` | 空資料夾 |
+| 品質 | QA 框架 | `07_Quality-Assurance/QA-Framework.md` | 待建立 |
+| 出版 | 正式成品 | `output/` | 空資料夾 |
 
-> **每章三份來源文件規則**：每章教材必須包含三份同步維護的來源文件 —— (1) 學生版 `05_Book-01/chapters/B01-CXX.md`、(2) 教師版 `05_Book-01/answer-keys/B01-CXX-Answers.md`、(3) 審查紀錄 `07_Quality-Assurance/chapter-reviews/B01-CXX-Review.md`。三份文件的章節 ID、題號、答案、術語必須完全一致；任何修改需同步更新三份文件並在 `Progress.md` 登錄。
+> **每章三份來源文件規則**（依 Baseline §4.1）：每章教材必須包含三份同步維護的來源文件 —— (1) 學生版 `05_Book-01/Part-*/B01-CXX.md`、(2) 教師版 `05_Book-01/Part-*/B01-CXX-Answers.md`、(3) 審查紀錄 `05_Book-01/Part-*/B01-CXX-QA.md`。三份文件的章節 ID、題號、答案、術語必須完全一致；任何修改需同步更新三份文件並在 `Progress.md` 登錄。第二冊沿用三檔結構，章節 ID 使用 B02-CXX，路徑為 `06_Book-02/parts/B02-CXX.md` 等。
 
 ### 2.3 文件與實際位置對照表（已核准，P-007 完成）
 
@@ -81,17 +81,17 @@
 | Agent 角色 | `00_Governance/Agent-Roles.md` | 存在（AI 建議待確認） |
 | 第一冊課程基準 | `02_Curriculum/Book-01-Curriculum.md` | 存在，現行基準 |
 | 第二冊課程基準 | `02_Curriculum/Book-02-Curriculum.md` | 待建立 |
-| 學習設計規格 | `04_Instructional-Design/Learning-Design.md` | 待建立 |
-| 章節模板 | `04_Instructional-Design/Chapter-Template.md` | 待建立 |
+| 學習設計規格 | `04_Instructional-Design/Instructional-Design-Framework.md` | 待建立 |
+| 章節模板 | `templates/Chapter-Template.md` | 待建立 |
 | 故事設定 | `03_Narrative/Story-Bible.md` | 待建立 |
 | 劇情大綱 | `03_Narrative/Plot-Outline.md` | 待建立 |
-| 章節對照表 | `03_Narrative/Chapter-Story-Mapping.md` | 待建立 |
-| 第一冊學生版 | `05_Book-01/chapters/` | 待製作 |
-| 第一冊教師版 | `05_Book-01/answer-keys/` | 待製作 |
-| 第二冊學生版 | `06_Book-02/chapters/` | 待製作 |
-| 第二冊教師版 | `06_Book-02/answer-keys/` | 待製作 |
-| 審查紀錄 | `07_Quality-Assurance/` | 待建立 |
-| 正式成品 | `outputs/` | 空資料夾 |
+| 章節對照表 | `03_Narrative/Chapter-Story-Mapping.csv` | 待建立 |
+| 第一冊學生版 | `05_Book-01/Part-*/B01-CXX.md` | 待製作 |
+| 第一冊教師版 | `05_Book-01/Part-*/B01-CXX-Answers.md` | 待製作 |
+| 第二冊學生版 | `06_Book-02/parts/B02-CXX.md` | 待製作 |
+| 第二冊教師版 | `06_Book-02/parts/B02-CXX-Answers.md` | 待製作 |
+| 審查紀錄 | `07_Quality-Assurance/QA-Framework.md` | 待建立 |
+| 正式成品 | `output/` | 空資料夾 |
 | 技能對照 | `skills/catalogue.md` | 需求清單；任務對照見 `skills/SKILL-ROUTING.md` |
 
 部分設計及審查文件尚未建立，應先確認實際存在及最新狀態，不得假裝已讀取或核准。`Book-01-Curriculum.md` 為章程及計畫指定的現行課程基準，不將舊版 `Book1_Curriculum.md` 視為另一套正式課程；引用章名與章序時以該檔為準，不得憑記憶改寫。

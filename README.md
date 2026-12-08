@@ -20,10 +20,10 @@
 
 ## 核心文件清單（35 份，已核准 Baseline v1.0）
 
-專案核心文件限定為 35 份，嚴禁新增或刪減；新增需經主責者書面審批。
+專案核心文件限定為 **35 份**（詳細清單見 `Project-Documentation-Baseline.md` §2），嚴禁新增或刪減；新增需經主責者書面審批。此處不再平行維護完整清單，完整 35 份清單以 Baseline §2 為唯一權威來源。
 
-| 類別 | 文件 | 路徑 | 狀態 |
-|------|------|------|------|
+| 類別 | 關鍵文件 | 路徑 | 狀態 |
+|------|----------|------|------|
 | 治理 | 專案章程 | `00_Governance/Project-Charter.md` | v0.1 草案待確認 |
 | 治理 | 執行計畫 | `00_Governance/plan.md` | 已核准 |
 | 治理 | 決策紀錄 | `00_Governance/Decision-Log.md` | 持續更新 |
@@ -34,15 +34,15 @@
 | 治理 | 專案總綱 | `README.md` | 已核准 |
 | 課程 | 第一冊課程基準 | `02_Curriculum/Book-01-Curriculum.md` | 現行基準 |
 | 課程 | 第二冊課程基準 | `02_Curriculum/Book-02-Curriculum.md` | 待建立 |
-| 課程 | 學習設計規格 | `04_Instructional-Design/Learning-Design.md` | 待建立 |
-| 課程 | 章節模板 | `04_Instructional-Design/Chapter-Template.md` | 待建立 |
+| 課程 | 教學設計框架 | `04_Instructional-Design/Instructional-Design-Framework.md` | 待建立 |
+| 課程 | 章節模板 | `templates/Chapter-Template.md` | 待建立 |
 | 敘事 | 故事設定 | `03_Narrative/Story-Bible.md` | 待建立 |
 | 敘事 | 劇情大綱 | `03_Narrative/Plot-Outline.md` | 待建立 |
-| 敘事 | 章節對照表 | `03_Narrative/Chapter-Story-Mapping.md` | 待建立 |
-| 教材 | 第一冊 32 章學生版 | `05_Book-01/chapters/B01-C01.md` 至 `B01-C32.md` | 待製作 |
-| 教材 | 第一冊 32 章教師版 | `05_Book-01/answer-keys/B01-C01-Answers.md` 至 `B01-C32-Answers.md` | 待製作 |
-| 教材 | 第二冊學生版 | `06_Book-02/chapters/` | 待製作 |
-| 教材 | 第二冊教師版 | `06_Book-02/answer-keys/` | 待製作 |
+| 敘事 | 章節對照表 | `03_Narrative/Chapter-Story-Mapping.csv` | 待建立 |
+| 教材 | 第一冊 32 章學生版 | `05_Book-01/Part-*/B01-CXX.md` | 待製作 |
+| 教材 | 第一冊 32 章教師版 | `05_Book-01/Part-*/B01-CXX-Answers.md` | 待製作 |
+| 教材 | 第二冊學生版 | `06_Book-02/parts/B02-CXX.md` | 待製作 |
+| 教材 | 第二冊教師版 | `06_Book-02/parts/B02-CXX-Answers.md` | 待製作 |
 | 研究 | 研究協定 | `01_Research/Research-Protocol.md` | 已核准 |
 | 研究 | 8 份研究報告 | `01_Research/reports/R-001.md` 至 `R-008.md` | 已完成 |
 | 研究 | 8 份審查報告 | `01_Research/reviews/RV-001.md` 至 `RV-008.md` | 已完成 |
@@ -50,12 +50,12 @@
 | 研究 | 證據矩陣 | `01_Research/evidence/Evidence-Matrix.csv` | 待建立 (RS-001) |
 | 研究 | 統一書目 | `01_Research/evidence/Bibliography.bib` | 待建立 (RS-002) |
 | 研究 | 研究綜整 | `01_Research/synthesis/Research-Synthesis.md` | 待建立 (RS-003) |
-| 品質 | 審查紀錄 | `07_Quality-Assurance/` | 待建立 |
-| 出版 | 正式成品 | `outputs/` | 空資料夾 |
+| 品質 | QA 框架 | `07_Quality-Assurance/QA-Framework.md` | 待建立 |
+| 出版 | 正式成品 | `output/` | 空資料夾 |
 
-> **每章三份來源文件規則**：每章教材必須包含三份同步維護的來源文件 —— (1) 學生版 `05_Book-01/chapters/B01-CXX.md`、(2) 教師版 `05_Book-01/answer-keys/B01-CXX-Answers.md`、(3) 審查紀錄 `07_Quality-Assurance/chapter-reviews/B01-CXX-Review.md`。三份文件的章節 ID、題號、答案、術語必須完全一致；任何修改需同步更新三份文件並在 `Progress.md` 登錄。
+> **每章三份來源文件規則**（依 Baseline §4.1）：每章教材必須包含三份同步維護的來源文件 —— (1) 學生版 `05_Book-01/Part-*/B01-CXX.md`、(2) 教師版 `05_Book-01/Part-*/B01-CXX-Answers.md`、(3) 審查紀錄 `05_Book-01/Part-*/B01-CXX-QA.md`。三份文件的章節 ID、題號、答案、術語必須完全一致；任何修改需同步更新三份文件並在 `Progress.md` 登錄。第二冊沿用三檔結構，章節 ID 使用 B02-CXX，路徑為 `06_Book-02/parts/B02-CXX.md` 等。
 
-## 資料夾導覽（已核准編號骨架）
+## 資料夾導覽（已核准編號骨架，依 Baseline §1）
 
 | 路徑 | 內容 | 狀態 |
 |---|---|---|
@@ -63,16 +63,16 @@
 | `01_Research/` | 研究報告、審查報告、修正報告、證據矩陣、書目、綜整 | **已有內容** |
 | `02_Curriculum/` | 第一冊現行課程基準、第二冊課程架構 | **已有內容** |
 | `03_Narrative/` | 故事設定、世界觀、人物、劇情大綱、章節對照、伏筆管理 | 空資料夾 |
-| `04_Instructional-Design/` | 學習設計規格、章節模板、評量設計 | 空資料夾 |
-| `05_Book-01/` | 第一冊教材與解答 | 空資料夾 |
-| `06_Book-02/` | 第二冊教材與解答 | 空資料夾 |
-| `07_Quality-Assurance/` | 審查紀錄、品質驗收 | 空資料夾 |
+| `04_Instructional-Design/` | 教學設計框架、評量框架、編輯風格指南 | 空資料夾 |
+| `05_Book-01/` | 第一冊教材與解答（Part-01 至 Part-06） | 空資料夾 |
+| `06_Book-02/` | 第二冊教材與解答（parts） | 空資料夾 |
+| `07_Quality-Assurance/` | QA 框架、審查報告 | 空資料夾 |
 | `08_Pilot-Teaching/` | 試教資料（含 `_private/` 學生原始資料） | 空資料夾 |
 | `09_Publishing/` | 排版與出版成品 | 空資料夾 |
 | `10_Knowledge-Base/` | 可重用知識資產 | 空資料夾 |
-| `outputs/` | 正式交付成品 | 空資料夾 |
+| `output/` | 正式交付成品 | 空資料夾 |
 | `skills/` | 專案技能庫（74 套已安裝技能） | **已有內容** |
-| `templates/` | 文件模板 | 空資料夾 |
+| `templates/` | Chapter-Template.md | 空資料夾 |
 | `tools/` | 工具腳本 | 空資料夾 |
 | `graft/.cache/` | Agent 工具快取（非專案成果，已 `.gitignore`） | 存在 |
 

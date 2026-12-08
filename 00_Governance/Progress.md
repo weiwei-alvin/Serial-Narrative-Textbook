@@ -16,7 +16,7 @@ updated: 2026-12-08
 | 已產出的教材內容 | 正式章稿、故事稿及解答均未開始；已有第一冊課程基準 |
 | 主要阻擋 | `P-002` 讀者定位未決；`P-004` 故事題材未決（`V-001` 已於 2026-12-07 解除） |
 | 版本控制 | **已初始化 Git（2026-12-08）**，初始提交 `7758f0f`；`outputs/` 正式成品是否入版控待 `P-011` 確認，學生私有資料位置約定 `08_Pilot-Teaching/_private/` |
-| 最後盤點 | **2026-12-08，SK-001、RV-001～RV-008、RM-001～RM-008、Baseline v1.0 核准** |
+| 最後盤點 | **2026-12-08，SK-001、RV-001～RV-008、RM-001～RM-008、Baseline v1.0 核准、同步修正完成** |
 
 ## 2. 階段 0 檢核（對照 `plan.md` §2）
 
@@ -78,13 +78,13 @@ updated: 2026-12-08
 
 另有 `graft/.cache/`（agent 工具快取，非專案成果，已列入 `.gitignore`）。
 
-### 4.3 尚不存在的基準文件（被既有文件引用）
+### 4.3 尚不存在的基準文件（被既有文件引用，依 Baseline §1、§2）
 
 | 文件 | 引用處 | 狀態 |
 | --- | --- | --- |
 | `Book-02-Curriculum.md` | README、章程、`plan.md` | 待建立（階段 1） |
-| `Learning-Design.md`、`Chapter-Template.md` | `plan.md`、`AGENTS.md` | 待建立（階段 1、3） |
-| `Story-Bible.md`、`Plot-Outline.md`、`Chapter-Story-Mapping.md` | `plan.md`、`AGENTS.md` | 待建立（階段 2） |
+| `04_Instructional-Design/Instructional-Design-Framework.md`、`templates/Chapter-Template.md` | `plan.md`、`AGENTS.md` | 待建立（階段 1、3） |
+| `03_Narrative/Story-Bible.md`、`03_Narrative/Plot-Outline.md`、`03_Narrative/Chapter-Story-Mapping.csv` | `plan.md`、`AGENTS.md` | 待建立（階段 2） |
 
 ## 5. 章節進度
 

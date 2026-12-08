@@ -54,7 +54,7 @@ updated: 2026-12-08
 | P-011 | 是否初始化 Git；正式成品（`outputs/`）是否入版控；學生原始資料私有資料夾約定（建議 `08_Pilot-Teaching/_private/`） | T-001 | **已執行（2026-12-08）**：`git init` 完成，初始提交 `7758f0f`；`.gitignore` 已生效（排除機密、學生私有資料、AI 快取、生成產物）；`outputs/` 是否入版控與正式版本標記策略待主責者確認 | 版本追溯、資料保護 | 否 | **部分完成（Git 初始化已執行，成品策略待確認）** |
 | P-012 | 英文拼寫變體（美式／英式）、中英語法術語表 | `AGENTS.md` §7 | 無 | 全部教材與解答 | 樣章前 | 待決策 |
 | P-013 | `Roadmap.md`（目前空白）與 `plan.md` 的分工：合併、刪除或另作高層時程 | T-001、主責者 2026-12-08 核准 Baseline v1.0 | 已確認：保留 `plan.md` 為唯一執行計畫，`Roadmap.md` 保留空白作為未來里程碑摘要位置，不合併、不刪除 | 文件重複 | 否 | **已確認（2026-12-08，依 Baseline v1.0）** |
-| P-014 | `結構圖.md` 規劃但尚未建立的治理檔案（`Milestones.md`、`Requirements.md`、`tickets/`）是否建立及時機 | T-001、主責者 2026-12-08 核准 Baseline v1.0 | 已確認：工單量增加後再建 `tickets/`（`00_Governance/tickets/`）；`Milestones.md`、`Requirements.md` 依專案規模決定是否建立；`結構圖.md` 保留為歷史規劃參考，不再作為正式權威來源 | 治理完整度 | 否 | **已確認（2026-12-08，依 Baseline v1.0）** |
+| P-014 | `結構圖.md` 規劃但尚未建立的治理檔案（`Milestones.md`、`Requirements.md`、`tickets/`）是否建立及時機 | T-001、主責者 2026-12-08 核准 Baseline v1.0 | 已確認：工單量增加後再建 `tickets/`；`Milestones.md`、`Requirements.md` 依專案規模決定是否建立；`結構圖.md` 保留為歷史規劃參考，不再作為正式權威來源 | 治理完整度 | 否 | **已確認（2026-12-08，依 Baseline v1.0）** |
 
 ## C. 待驗證資訊
 
