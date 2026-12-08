@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/0023-8333.00136",
+      "title": "",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "url": "https://benjamins.com/catalog/sibil.48.18goo",
+      "title": "",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1467-9922.2010.00562.x",
+      "title": "",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "url": "https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/measuring-implicit-and-explicit-knowledge-of-a-second-language-a-psychometric-study/0708428E45AEA716C06E47ED37785D4E",
+      "title": "",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "url": "https://www.cambridge.org/core/books/practice-in-a-second-language/DA3B2EE4D2CCF15F9629177397CD5746",
+      "title": "",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "url": "https://www.cambridge.org/core/books/cambridge-grammar-of-the-english-language/A78402ABF5176AD283494180BCA2046F",
+      "title": "",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "url": "https://www.englishprofile.org/english-grammar-profile",
+      "title": "",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

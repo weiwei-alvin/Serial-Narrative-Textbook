@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://www.cambridge.org/core/books/cambridge-grammar-of-the-english-language/A78402ABF5176AD283494180BCA2046F",
+      "title": "",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "url": "https://www.pearson.com/en-us/subject-catalog/p/longman-grammar-of-spoken-and-written-english/P200000003276",
+      "title": "",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "url": "https://benjamins.com/catalog/slcs.15",
+      "title": "",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-companion-volume-and-its-language-versions",
+      "title": "",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "url": "https://www.englishprofile.org/english-grammar-profile",
+      "title": "",
+      "accessed": "2026-12-08"
+    }
+  ]
+}

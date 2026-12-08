@@ -1,0 +1,95 @@
+# .gitignore｜連載式敘事教材
+# 建立：2026-12-07（T-001）。本專案目前尚未初始化 Git（Decision-Log P-011），
+# 本檔在 git init 後才生效。規則說明見 AGENTS.md 第 9 節。
+
+# ── 1. 機密與憑證（API Key、權杖、密碼）──────────────────────────
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+**/secrets.*
+**/credentials*.json
+**/service-account*.json
+**/*token*.json
+**/client_secret*.json
+.netrc
+
+# ── 2. 學生資料與試教原始資料（去識別化前不得進入版控）──────────
+# 約定：原始學生作品、名單、成績、同意書等放在任一 _private/ 資料夾
+# （建議 08_Pilot-Teaching/_private/），去識別化後才移到受版控位置。
+_private/
+**/_private/
+08_Pilot-Teaching/raw/
+08_Pilot-Teaching/**/student-data/
+08_Pilot-Teaching/**/consent/
+*.roster.*
+*-roster.*
+*_PII.*
+*-PII.*
+
+# ── 3. AI agent 本機設定與工具快取 ────────────────────────────
+.claude/settings.local.json
+.claude/worktrees/
+.gemini/*.local.*
+.gemini/tmp/
+graft/.cache/
+.serena/cache/
+.codebase-memory/
+.cache/
+
+# ── 4. 生成產物與暫存 ─────────────────────────────────────────
+# outputs/ 為正式成品資料夾；匯出中間檔不入版控。正式版本是否入版控待決策（P-011）。
+outputs/_build/
+outputs/tmp/
+outputs/**/*.tmp
+_build/
+build/
+dist/
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*.log
+
+# Office／Word 鎖定檔與自動回復檔
+~$*
+*.~lock.*#
+*.asd
+*.wbk
+
+# Pandoc／LaTeX 中間檔
+*.aux
+*.toc
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# Python 輔助工具（tools/）
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Node 輔助工具（tools/）
+node_modules/
+
+# ── 5. 作業系統與編輯器 ───────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.code-workspace
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
