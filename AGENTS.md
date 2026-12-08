@@ -28,30 +28,71 @@
 
 本文件規範 agent 的工作方法，不取代課程、故事或評量的內容基準。文件互相衝突時，指出衝突及影響，依已確立決策處理；無法判定者記入 `Decision-Log.md` 的待決策事項，不得自行覆寫或定案。
 
-### 2.2 文件與實際位置
+### 2.2 核心文件清單（已核准 Baseline v1.0，凍結不得擴張）
 
-專案已採編號資料夾骨架（見 `00_Governance/結構圖.md`），但 `README.md`、`Project-Charter.md`、`plan.md` 仍沿用較早的路徑寫法（如 `review/`、`design/`、`story/`、根目錄 `Book-01-Curriculum.md`）。在主責者確認路徑對應（Decision-Log `P-007`）之前，依下表理解舊引用；標示「AI 建議」的位置未經批准，新建檔案前先確認。
+專案核心文件限定為以下 35 份，嚴禁新增或刪減；新增需經主責者書面審批並記入 `Decision-Log.md`。
 
-| 文件 | 舊引用寫法 | 現行／建議位置 | 狀態 |
-| --- | --- | --- | --- |
-| 專案導覽 | `README.md` | `README.md` | 存在 |
-| 專案章程 | `Project-Charter.md` | `00_Governance/Project-Charter.md` | 存在，v0.1 草案待確認 |
-| 執行計畫 | `plan.md` | `00_Governance/plan.md` | 存在 |
-| Roadmap | — | `00_Governance/Roadmap.md` | 空白檔案，用途待定（`P-013`） |
-| 決策紀錄 | `review/decision-log.md` | `00_Governance/Decision-Log.md` | 存在（T-001 建立） |
-| 進度紀錄 | `review/progress.md` | `00_Governance/Progress.md` | 存在（T-001 建立） |
-| 風險登錄 | — | `00_Governance/Risk-Register.md` | 存在（T-001 建立） |
-| Agent 角色 | — | `00_Governance/Agent-Roles.md` | 存在（T-001 建立） |
-| 第一冊課程基準 | `Book-01-Curriculum.md` | `02_Curriculum/Book-01-Curriculum.md`（已移至編號資料夾，根目錄舊檔為過渡連結） | 存在，現行基準 |
-| 第二冊課程基準 | `Book-02-Curriculum.md` | `02_Curriculum/Book-02-Curriculum.md` | 待建立 |
-| 學習設計規格 | `design/Learning-Design.md` | `04_Instructional-Design/`（AI 建議） | 待建立 |
-| 章節模板 | `design/Chapter-Template.md` | `04_Instructional-Design/` 或 `templates/`（待定） | 待建立 |
-| 故事設定 | `story/Story-Bible.md` 等 | `03_Narrative/`（AI 建議） | 待建立 |
-| 第一冊教材／解答 | `book-01/chapters/`、`book-01/answer-keys/` | `05_Book-01/chapters/`、`05_Book-01/answer-keys/`（AI 建議） | 待建立 |
-| 第二冊教材／解答 | `book-02/` | `06_Book-02/`（AI 建議） | 待建立 |
-| 審查紀錄 | `review/` | `07_Quality-Assurance/`（AI 建議） | 待建立 |
-| 正式成品 | `output/` | `outputs/`（實際資料夾名稱） | 空資料夾 |
-| 技能對照 | `skills/catalogue.md` | `skills/catalogue.md` | 需求清單；任務對照見 `skills/SKILL-ROUTING.md` |
+| 類別 | 文件 | 路徑 | 狀態 |
+|------|------|------|------|
+| 治理 | 專案章程 | `00_Governance/Project-Charter.md` | v0.1 草案待確認 |
+| 治理 | 執行計畫 | `00_Governance/plan.md` | 已核准 |
+| 治理 | 決策紀錄 | `00_Governance/Decision-Log.md` | 持續更新 |
+| 治理 | 進度紀錄 | `00_Governance/Progress.md` | 持續更新 |
+| 治理 | 風險登錄 | `00_Governance/Risk-Register.md` | 持續更新 |
+| 治理 | Agent 角色 | `00_Governance/Agent-Roles.md` | AI 建議待確認 |
+| 治理 | 驗收標準 | `00_Governance/Acceptance-Criteria.md` | 已核准 |
+| 治理 | 專案總綱 | `README.md` | 已核准 |
+| 課程 | 第一冊課程基準 | `02_Curriculum/Book-01-Curriculum.md` | 現行基準 |
+| 課程 | 第二冊課程基準 | `02_Curriculum/Book-02-Curriculum.md` | 待建立 |
+| 課程 | 學習設計規格 | `04_Instructional-Design/Learning-Design.md` | 待建立 |
+| 課程 | 章節模板 | `04_Instructional-Design/Chapter-Template.md` | 待建立 |
+| 敘事 | 故事設定 | `03_Narrative/Story-Bible.md` | 待建立 |
+| 敘事 | 劇情大綱 | `03_Narrative/Plot-Outline.md` | 待建立 |
+| 敘事 | 章節對照表 | `03_Narrative/Chapter-Story-Mapping.md` | 待建立 |
+| 教材 | 第一冊 32 章學生版 | `05_Book-01/chapters/B01-C01.md` 至 `B01-C32.md` | 待製作 |
+| 教材 | 第一冊 32 章教師版 | `05_Book-01/answer-keys/B01-C01-Answers.md` 至 `B01-C32-Answers.md` | 待製作 |
+| 教材 | 第二冊學生版 | `06_Book-02/chapters/` | 待製作 |
+| 教材 | 第二冊教師版 | `06_Book-02/answer-keys/` | 待製作 |
+| 研究 | 研究協定 | `01_Research/Research-Protocol.md` | 已核准 |
+| 研究 | 8 份研究報告 | `01_Research/reports/R-001.md` 至 `R-008.md` | 已完成 |
+| 研究 | 8 份審查報告 | `01_Research/reviews/RV-001.md` 至 `RV-008.md` | 已完成 |
+| 研究 | 8 份修正報告 | `01_Research/remediation/RM-001.md` 至 `RM-008.md` | 已完成 |
+| 研究 | 證據矩陣 | `01_Research/evidence/Evidence-Matrix.csv` | 待建立 (RS-001) |
+| 研究 | 統一書目 | `01_Research/evidence/Bibliography.bib` | 待建立 (RS-002) |
+| 研究 | 研究綜整 | `01_Research/synthesis/Research-Synthesis.md` | 待建立 (RS-003) |
+| 品質 | 審查紀錄 | `07_Quality-Assurance/` | 待建立 |
+| 出版 | 正式成品 | `outputs/` | 空資料夾 |
+
+> **每章三份來源文件規則**：每章教材必須包含三份同步維護的來源文件 —— (1) 學生版 `05_Book-01/chapters/B01-CXX.md`、(2) 教師版 `05_Book-01/answer-keys/B01-CXX-Answers.md`、(3) 審查紀錄 `07_Quality-Assurance/chapter-reviews/B01-CXX-Review.md`。三份文件的章節 ID、題號、答案、術語必須完全一致；任何修改需同步更新三份文件並在 `Progress.md` 登錄。
+
+### 2.3 文件與實際位置對照表（已核准，P-007 完成）
+
+專案已全面採用編號資料夾骨架，舊路徑寫法（`review/`、`design/`、`story/`、`book-01/`、`output/`）已棄用。
+
+| 文件 | 現行位置 | 狀態 |
+|------|----------|------|
+| 專案導覽 | `README.md` | 存在 |
+| 專案章程 | `00_Governance/Project-Charter.md` | 存在，v0.1 草案待確認 |
+| 執行計畫 | `00_Governance/plan.md` | 存在 |
+| Roadmap | `00_Governance/Roadmap.md` | 空白檔案，用途待定（`P-013`） |
+| 決策紀錄 | `00_Governance/Decision-Log.md` | 存在（持續更新） |
+| 進度紀錄 | `00_Governance/Progress.md` | 存在（持續更新） |
+| 風險登錄 | `00_Governance/Risk-Register.md` | 存在（持續更新） |
+| Agent 角色 | `00_Governance/Agent-Roles.md` | 存在（AI 建議待確認） |
+| 第一冊課程基準 | `02_Curriculum/Book-01-Curriculum.md` | 存在，現行基準 |
+| 第二冊課程基準 | `02_Curriculum/Book-02-Curriculum.md` | 待建立 |
+| 學習設計規格 | `04_Instructional-Design/Learning-Design.md` | 待建立 |
+| 章節模板 | `04_Instructional-Design/Chapter-Template.md` | 待建立 |
+| 故事設定 | `03_Narrative/Story-Bible.md` | 待建立 |
+| 劇情大綱 | `03_Narrative/Plot-Outline.md` | 待建立 |
+| 章節對照表 | `03_Narrative/Chapter-Story-Mapping.md` | 待建立 |
+| 第一冊學生版 | `05_Book-01/chapters/` | 待製作 |
+| 第一冊教師版 | `05_Book-01/answer-keys/` | 待製作 |
+| 第二冊學生版 | `06_Book-02/chapters/` | 待製作 |
+| 第二冊教師版 | `06_Book-02/answer-keys/` | 待製作 |
+| 審查紀錄 | `07_Quality-Assurance/` | 待建立 |
+| 正式成品 | `outputs/` | 空資料夾 |
+| 技能對照 | `skills/catalogue.md` | 需求清單；任務對照見 `skills/SKILL-ROUTING.md` |
 
 部分設計及審查文件尚未建立，應先確認實際存在及最新狀態，不得假裝已讀取或核准。`Book-01-Curriculum.md` 為章程及計畫指定的現行課程基準，不將舊版 `Book1_Curriculum.md` 視為另一套正式課程；引用章名與章序時以該檔為準，不得憑記憶改寫。
 

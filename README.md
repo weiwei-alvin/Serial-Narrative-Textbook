@@ -11,24 +11,57 @@
 | 第一冊：文法 | 建立完整的核心語法知識，成為學生最後一次需要系統性學習文法的教材 | 現行架構：六篇、32 章 |
 | 第二冊：句型與表達 | 掌握常用與進階句式，依情境選擇自然、精確的英文表達 | 正式目錄待建立 |
 
-## 主要文件
+## 專案狀態（2026-12-08）
 
-| 文件 | 用途 |
-|---|---|
-| [Project-Charter.md](00_Governance/Project-Charter.md) | 專案章程：願景、範圍、設計原則、治理及成功標準（待確認草案） |
-| [plan.md](00_Governance/plan.md) | 執行計畫：階段、任務、里程碑與驗收標準 |
-| [Book-01-Curriculum.md](02_Curriculum/Book-01-Curriculum.md) | 第一冊現行課程架構（六篇、32 章） |
-| `Book-02-Curriculum.md` | 第二冊課程架構（待建立） |
+- **目前階段**：設計階段（Phase 2.1 研究修正完成，待進入 Phase 3 研究整合）
+- **已完成**：雙冊定位、第一冊 32 章課程基準、8 份研究報告、8 份審查報告、8 份修正報告、專案治理文件、Git 倉庫初始化
+- **主要阻擋**：P-002 讀者定位未決、P-004 故事題材未決
+- **版本控制**：Git 已初始化（提交 `fec0e2f`），`.gitignore` 生效
 
-## 資料夾導覽
+## 核心文件清單（35 份，已核准 Baseline v1.0）
 
-以下為實際資料夾配置（依編號骨架，見 `00_Governance/結構圖.md`）。
+專案核心文件限定為 35 份，嚴禁新增或刪減；新增需經主責者書面審批。
+
+| 類別 | 文件 | 路徑 | 狀態 |
+|------|------|------|------|
+| 治理 | 專案章程 | `00_Governance/Project-Charter.md` | v0.1 草案待確認 |
+| 治理 | 執行計畫 | `00_Governance/plan.md` | 已核准 |
+| 治理 | 決策紀錄 | `00_Governance/Decision-Log.md` | 持續更新 |
+| 治理 | 進度紀錄 | `00_Governance/Progress.md` | 持續更新 |
+| 治理 | 風險登錄 | `00_Governance/Risk-Register.md` | 持續更新 |
+| 治理 | Agent 角色 | `00_Governance/Agent-Roles.md` | AI 建議待確認 |
+| 治理 | 驗收標準 | `00_Governance/Acceptance-Criteria.md` | 已核准 |
+| 治理 | 專案總綱 | `README.md` | 已核准 |
+| 課程 | 第一冊課程基準 | `02_Curriculum/Book-01-Curriculum.md` | 現行基準 |
+| 課程 | 第二冊課程基準 | `02_Curriculum/Book-02-Curriculum.md` | 待建立 |
+| 課程 | 學習設計規格 | `04_Instructional-Design/Learning-Design.md` | 待建立 |
+| 課程 | 章節模板 | `04_Instructional-Design/Chapter-Template.md` | 待建立 |
+| 敘事 | 故事設定 | `03_Narrative/Story-Bible.md` | 待建立 |
+| 敘事 | 劇情大綱 | `03_Narrative/Plot-Outline.md` | 待建立 |
+| 敘事 | 章節對照表 | `03_Narrative/Chapter-Story-Mapping.md` | 待建立 |
+| 教材 | 第一冊 32 章學生版 | `05_Book-01/chapters/B01-C01.md` 至 `B01-C32.md` | 待製作 |
+| 教材 | 第一冊 32 章教師版 | `05_Book-01/answer-keys/B01-C01-Answers.md` 至 `B01-C32-Answers.md` | 待製作 |
+| 教材 | 第二冊學生版 | `06_Book-02/chapters/` | 待製作 |
+| 教材 | 第二冊教師版 | `06_Book-02/answer-keys/` | 待製作 |
+| 研究 | 研究協定 | `01_Research/Research-Protocol.md` | 已核准 |
+| 研究 | 8 份研究報告 | `01_Research/reports/R-001.md` 至 `R-008.md` | 已完成 |
+| 研究 | 8 份審查報告 | `01_Research/reviews/RV-001.md` 至 `RV-008.md` | 已完成 |
+| 研究 | 8 份修正報告 | `01_Research/remediation/RM-001.md` 至 `RM-008.md` | 已完成 |
+| 研究 | 證據矩陣 | `01_Research/evidence/Evidence-Matrix.csv` | 待建立 (RS-001) |
+| 研究 | 統一書目 | `01_Research/evidence/Bibliography.bib` | 待建立 (RS-002) |
+| 研究 | 研究綜整 | `01_Research/synthesis/Research-Synthesis.md` | 待建立 (RS-003) |
+| 品質 | 審查紀錄 | `07_Quality-Assurance/` | 待建立 |
+| 出版 | 正式成品 | `outputs/` | 空資料夾 |
+
+> **每章三份來源文件規則**：每章教材必須包含三份同步維護的來源文件 —— (1) 學生版 `05_Book-01/chapters/B01-CXX.md`、(2) 教師版 `05_Book-01/answer-keys/B01-CXX-Answers.md`、(3) 審查紀錄 `07_Quality-Assurance/chapter-reviews/B01-CXX-Review.md`。三份文件的章節 ID、題號、答案、術語必須完全一致；任何修改需同步更新三份文件並在 `Progress.md` 登錄。
+
+## 資料夾導覽（已核准編號骨架）
 
 | 路徑 | 內容 | 狀態 |
 |---|---|---|
-| `00_Governance/` | 專案章程、執行計畫、決策紀錄、進度、風險登錄、Agent 角色 | 已建立 |
-| `01_Research/` | 研究報告（R-001～R-008）、審查報告（RV-001～RV-008）、證據矩陣、書目、綜整與設計建議 | **已有內容** |
-| `02_Curriculum/` | 第一冊現行課程基準（六篇、32 章）、第二冊課程架構（待建立） | **已有內容** |
+| `00_Governance/` | 專案章程、執行計畫、決策紀錄、進度、風險登錄、Agent 角色、驗收標準 | 已建立 |
+| `01_Research/` | 研究報告、審查報告、修正報告、證據矩陣、書目、綜整 | **已有內容** |
+| `02_Curriculum/` | 第一冊現行課程基準、第二冊課程架構 | **已有內容** |
 | `03_Narrative/` | 故事設定、世界觀、人物、劇情大綱、章節對照、伏筆管理 | 空資料夾 |
 | `04_Instructional-Design/` | 學習設計規格、章節模板、評量設計 | 空資料夾 |
 | `05_Book-01/` | 第一冊教材與解答 | 空資料夾 |
@@ -43,8 +76,19 @@
 | `tools/` | 工具腳本 | 空資料夾 |
 | `graft/.cache/` | Agent 工具快取（非專案成果，已 `.gitignore`） | 存在 |
 
+## 主要文件連結
+
+| 文件 | 用途 |
+|---|---|
+| [Project-Charter.md](00_Governance/Project-Charter.md) | 專案章程：願景、範圍、設計原則、治理及成功標準（待確認草案） |
+| [plan.md](00_Governance/plan.md) | 執行計畫：階段、任務、里程碑與驗收標準 |
+| [Book-01-Curriculum.md](02_Curriculum/Book-01-Curriculum.md) | 第一冊現行課程架構（六篇、32 章） |
+| [Decision-Log.md](00_Governance/Decision-Log.md) | 決策紀錄：已確立決策、待決策、待驗證 |
+| [Progress.md](00_Governance/Progress.md) | 進度紀錄：實際製作與審查狀態 |
+| [Risk-Register.md](00_Governance/Risk-Register.md) | 風險登錄 |
+
 ## 開發入口
 
-目前處於課程與教材設計階段。請依 `plan.md` 的優先順序推進：確認讀者定位與使用情境、完成雙冊課程及敘事設計，再以第一冊第 03 章〈五大句型與動詞類型〉作為優先樣章，驗證後逐批製作。
+目前處於課程與教材設計階段。**Phase 2.1 研究修正已完成（RM-001～RM-008 交付待驗收）**，下一步為 **Phase 3 研究整合（RS-001～RS-003）**。請依 `plan.md` 優先順序推進：確認讀者定位與使用情境（P-002）、完成雙冊課程及敘事設計，再以第一冊第 03 章〈五大句型與動詞類型〉作為優先樣章，驗證後逐批製作。
 
 本文件僅供專案導覽；詳細原則與範圍請參閱專案章程，任務狀態及驗收以執行計畫與後續審查紀錄為準。若涉及既有課程或重大設定變更，須經專案主責者確認。

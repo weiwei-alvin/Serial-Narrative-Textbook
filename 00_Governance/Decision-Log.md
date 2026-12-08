@@ -47,14 +47,14 @@ updated: 2026-12-08
 | P-004 | 故事題材、角色、時空背景、視角、情節與結局 | 章程 §5、§8；`plan.md` §4 | 無 | 階段 2 全部、樣章場景 | 階段 2 | 待決策 |
 | P-005 | 章節篇幅、題量、精熟門檻、評分權重 | 章程 §8；`plan.md` §9 | `plan.md`：於樣章階段校準 | 模板、評量、量產 | 階段 3 定案 | 待決策 |
 | P-006 | 試教對象、製作資源、時程、預算、出版規格 | 章程 §8 | 無 | 階段 3 試教、階段 6 | 部分 | 待決策 |
-| P-007 | 正式採用編號資料夾結構（`結構圖.md`），並將 `README.md`、章程、`plan.md` 中的舊路徑（`review/`、`design/`、`story/`、`book-01/`、根目錄課程檔、`output/`）更新為對應位置 | T-001 一致性審查 | AI 建議：採 `AGENTS.md` §2.2 對照表；本次未改動上述三份文件。註：主責者將 `Book-01-Curriculum.md` 放在根目錄（與既有文件引用一致），是否移至 `02_Curriculum/` 一併在本項決定 | 文件連結、agent 找檔、新檔位置 | 否（已有對照表暫代） | 待決策 |
+| P-007 | 正式採用編號資料夾結構，並將 `README.md`、章程、`plan.md`、`AGENTS.md`、`CLAUDE.md` 中的舊路徑（`review/`、`design/`、`story/`、`book-01/`、`book-02/`、`output/`、`design/Learning-Design.md`、`design/Chapter-Template.md`、`story/Story-Bible.md` 等）更新為編號資料夾對應位置 | T-001 一致性審查、主責者 2026-12-08 核准 Baseline v1.0 | 已完成：README.md、plan.md、AGENTS.md、CLAUDE.md、Project-Charter.md 統一指向編號資料夾路徑（`00_Governance/`、`02_Curriculum/`、`03_Narrative/`、`04_Instructional-Design/`、`05_Book-01/`、`06_Book-02/`、`07_Quality-Assurance/`、`outputs/`） | 文件連結、agent 找檔、新檔位置 | 否 | **已完成（2026-12-08，主責者核准 Baseline v1.0）** |
 | P-008 | 跨冊敘事結構：第一冊階段性收束、第二冊承接主線並完成結局 | 章程 §5（「既有設計提案」） | 沿用提案 | 階段 2 主線設計 | 階段 2 | 待決策 |
 | P-009 | 採用 `Agent-Roles.md` 的角色分工及 `所序文檔.md` 的 AI 平台指派 | T-001 | AI 建議：先採用角色定義，平台指派逐工單確認 | 工單派發、審查分工 | 否 | 待決策 |
 | P-010 | 技能路由已交付；追加安裝及 Custom 是否開發 | T-001、skills/SKILL-ROUTING.md | 現有 74 套件可依路由使用，另開工單決定新增項目 | 教材工單 | 僅阻擋需新增技能的步驟 | 部分已執行，開發待決策 |
 | P-011 | 是否初始化 Git；正式成品（`outputs/`）是否入版控；學生原始資料私有資料夾約定（建議 `08_Pilot-Teaching/_private/`） | T-001 | **已執行（2026-12-08）**：`git init` 完成，初始提交 `7758f0f`；`.gitignore` 已生效（排除機密、學生私有資料、AI 快取、生成產物）；`outputs/` 是否入版控與正式版本標記策略待主責者確認 | 版本追溯、資料保護 | 否 | **部分完成（Git 初始化已執行，成品策略待確認）** |
 | P-012 | 英文拼寫變體（美式／英式）、中英語法術語表 | `AGENTS.md` §7 | 無 | 全部教材與解答 | 樣章前 | 待決策 |
-| P-013 | `Roadmap.md`（目前空白）與 `plan.md` 的分工：合併、刪除或另作高層時程 | T-001 | AI 建議：保留 `plan.md` 為唯一執行計畫，Roadmap 只放里程碑摘要 | 文件重複 | 否 | 待決策 |
-| P-014 | `結構圖.md` 規劃但尚未建立的治理檔案（`Milestones.md`、`Requirements.md`、`tickets/`）是否建立及時機 | T-001 | AI 建議：工單量增加後再建 `tickets/`；其餘待需要時建立 | 治理完整度 | 否 | 待決策 |
+| P-013 | `Roadmap.md`（目前空白）與 `plan.md` 的分工：合併、刪除或另作高層時程 | T-001、主責者 2026-12-08 核准 Baseline v1.0 | 已確認：保留 `plan.md` 為唯一執行計畫，`Roadmap.md` 保留空白作為未來里程碑摘要位置，不合併、不刪除 | 文件重複 | 否 | **已確認（2026-12-08，依 Baseline v1.0）** |
+| P-014 | `結構圖.md` 規劃但尚未建立的治理檔案（`Milestones.md`、`Requirements.md`、`tickets/`）是否建立及時機 | T-001、主責者 2026-12-08 核准 Baseline v1.0 | 已確認：工單量增加後再建 `tickets/`（`00_Governance/tickets/`）；`Milestones.md`、`Requirements.md` 依專案規模決定是否建立；`結構圖.md` 保留為歷史規劃參考，不再作為正式權威來源 | 治理完整度 | 否 | **已確認（2026-12-08，依 Baseline v1.0）** |
 
 ## C. 待驗證資訊
 
@@ -77,6 +77,7 @@ updated: 2026-12-08
 | 2026-12-08 | G-002 / G-006 | 關閉 `V-004`（74 套技能完整安裝）、更新 `V-006`（Codex CLI 專案讀檔與路由測試通過）、新增 `V-007`（doc-coauthoring 授權缺口） | T-001 實測結果、`Progress.md` §5.1、`Acceptance-Criteria.md`、`skills/SKILL-REGISTRY.md` |
 | 2026-12-08 | G-003 / G-004 / G-008 | 更新 `P-007` 路徑一致性（README、章程、計畫、AGENTS、CLAUDE 統一指向編號資料夾）；`P-011` Git 初始化完成 | `git init`、`7758f0f`、`.gitignore` 生效 |
 | 2026-12-08 | RM-001～RM-008 | Phase 2.1 研究修正階段完成：八份修正報告（RM-001～RM-008）交付 `01_Research/remediation/`；依 RV-001～RV-008 審查結果逐項修正，包含書目修正、因果降級、參數標記、固定門檻撤回、Evidence-to-Design Matrix 補建、評量邏輯修正、來源分級與定位修正 | `01_Research/remediation/RM-001-Remediation.md` 至 `RM-008-Remediation.md`、`Progress.md`、`RV-001`～`RV-008` |
+| 2026-12-08 | Baseline v1.0 核准 | 主責者核准 Project Documentation Baseline v1.0：凍結 35 份核心文件清單、確認編號資料夾結構、確認 Phase 3 僅含 RS-001～RS-003 三項交付物、確認四類 Design Recommendations 併入 RS-003、確認 P-007/P-013/P-014 狀態 | `Project-Documentation-Baseline.md` v1.0、`Progress.md`、`Decision-Log.md`、`AGENTS.md`、`plan.md`、`README.md` |
 
 ## T-001 執行註記（2026-12-07）
 

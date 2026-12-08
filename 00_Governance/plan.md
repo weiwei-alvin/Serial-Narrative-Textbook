@@ -29,13 +29,13 @@
 - [x] 建立本次交付的 `README.md` 與 `plan.md` 初稿。
 - [ ] 確認主要讀者及程度範圍、先備知識與使用情境（自學、課堂或兩者）。
 - [ ] 確認每冊期望達成的能力、預計篇幅與製作限制。
-- [ ] 確認專案總綱及執行計畫，建立 `review/decision-log.md`。
+- [ ] 確認專案總綱及執行計畫，建立 `00_Governance/Decision-Log.md`。
 
 **驗收：** 已確立內容與待決策事項清楚區分；沒有未經確認的故事設定、章數或期限被寫成既定事實。
 
 ## 3. 階段 1｜雙冊課程設計
 
-交付：`Book-02-Curriculum.md`、`design/Learning-Design.md`。
+交付：`Book-02-Curriculum.md`、`04_Instructional-Design/Learning-Design.md`。
 
 - [ ] 保留第一冊現行 32 章，檢查各章先備知識及重複內容；若需調整，先記錄理由並確認，不直接改動基準目錄。
 - [ ] 建立第一冊各章 Foundation／Core／Extension 的可觀察學習成果。
@@ -51,7 +51,7 @@
 
 ## 4. 階段 2｜跨冊敘事設計
 
-交付：`story/Story-Bible.md`、`story/Plot-Outline.md`、`story/Chapter-Story-Mapping.md`。
+交付：`03_Narrative/Story-Bible.md`、`03_Narrative/Plot-Outline.md`、`03_Narrative/Chapter-Story-Mapping.md`。
 
 - [ ] 決定故事題材、主要讀者適切性、敘事視角及整體風格。
 - [ ] 設計主要與次要角色，記錄姓名、動機、關係、秘密、限制及成長弧。
@@ -82,7 +82,7 @@
 
 優先樣章：**第一冊第 03 章〈五大句型與動詞類型〉**。此為依現行 32 章目錄提出的製作順序，並非更改讀者閱讀順序；最初討論的第 2 章五大句型在修訂後已移至第 3 章。
 
-交付：`design/Chapter-Template.md`、`book-01/chapters/B01-C03.md`、`book-01/answer-keys/B01-C03-Answers.md`、樣章審查紀錄。
+交付：`04_Instructional-Design/Chapter-Template.md`、`05_Book-01/chapters/B01-C03.md`、`05_Book-01/answer-keys/B01-C03-Answers.md`、樣章審查紀錄。
 
 - [ ] 設定樣章明確學習成果，包含辨認、解釋差異、改寫及獨立翻譯。
 - [ ] 撰寫與故事設定相符的場景，必要時提供第 01–02 章先備知識提示。
@@ -201,7 +201,19 @@
 | 教材品質或風格漂移 | 固定模板、批次驗收、統一術語與審查清單 |
 | 無實際學習成效資料 | 將編輯驗收與教學實測分開，記錄證據及限制 |
 
-## 12. 下一步（依優先順序）
+## 12. Phase 3 Research Consolidation（研究整合階段）
+
+**僅包含以下三項主要交付物**：
+
+| Task ID | 交付物 | 說明 |
+|---|---|---|
+| RS-001 | `01_Research/evidence/Evidence-Matrix.csv` | 統一 18 欄 Evidence Matrix，合併重複、保留衝突、標記驗證狀態 |
+| RS-002 | `01_Research/evidence/Bibliography.bib` | 正規化 BibTeX，書目去重、DOI 正規化、Citation Key 統一 |
+| RS-003 | `01_Research/synthesis/Research-Synthesis.md` | 跨研究綜整，含四類 Design Recommendations（課程、敘事、教學、評量） |
+
+> **四類 Design Recommendations 已合併納入 RS-003 Research-Synthesis.md**，不再作為獨立強制交付物。原 RS-004～RS-007（Curriculum/Narrative/Instructional/Assessment Design Recommendations）取消獨立維護。
+
+## 13. 下一步（依優先順序）
 
 1. 確定主要讀者、程度範圍與教材使用情境。
 2. 依雙冊分工起草第二冊課程架構，同步完成第一冊學習成果及知識依賴設計。

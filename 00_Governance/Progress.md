@@ -12,11 +12,11 @@ updated: 2026-12-08
 
 | 項目 | 狀態 |
 | --- | --- |
-| 目前階段 | **階段 0「確立範圍」進行中（`plan.md` §1）<br>研究驗證階段（RV-001～RV-008）已完成<br>研究修正階段（RM-001～RM-008）已完成** |
+| 目前階段 | **階段 0「確立範圍」進行中（`plan.md` §1）<br>研究驗證階段（RV-001～RV-008）已完成<br>研究修正階段（RM-001～RM-008）已完成<br>文件基準已核准（Baseline v1.0，2026-12-08），準備進入 Phase 3 研究整合** |
 | 已產出的教材內容 | 正式章稿、故事稿及解答均未開始；已有第一冊課程基準 |
 | 主要阻擋 | `P-002` 讀者定位未決；`P-004` 故事題材未決（`V-001` 已於 2026-12-07 解除） |
 | 版本控制 | **已初始化 Git（2026-12-08）**，初始提交 `7758f0f`；`outputs/` 正式成品是否入版控待 `P-011` 確認，學生私有資料位置約定 `08_Pilot-Teaching/_private/` |
-| 最後盤點 | **2026-12-08，SK-001、RV-001～RV-008、RM-001～RM-008** |
+| 最後盤點 | **2026-12-08，SK-001、RV-001～RV-008、RM-001～RM-008、Baseline v1.0 核准** |
 
 ## 2. 階段 0 檢核（對照 `plan.md` §2）
 
@@ -64,13 +64,17 @@ updated: 2026-12-08
 
 `結構圖.md` 列出但尚未建立的治理檔案：`Milestones.md`、`Requirements.md`、`tickets/`（`P-014`）。
 
-### 4.2 內容資料夾
+### 4.2 內容資料夾（依 Baseline v1.0 核准結構）
 
 | 資料夾 | 狀態 | 實際內容（2026-12-08） |
 | --- | --- | --- |
-| `01_Research/` | **已有內容** | `reports/` 8 份研究報告（R-001～R-008）、`reviews/` 8 份審查報告（RV-001～RV-008）、`remediation/` 8 份修正報告（RM-001～RM-008）、`evidence/`、`synthesis/`、`Research-Protocol.md`、`架構.md`、`citations-ledger.json` |
-| `02_Curriculum/` | **已有內容** | `Book-01-Curriculum.md`（現行基準，已移至此） |
+| `01_Research/` | **已有內容** | `reports/` 8 份研究報告、`reviews/` 8 份審查報告、`remediation/` 8 份修正報告、`evidence/`、`synthesis/`、`Research-Protocol.md`、`citations-ledger.json` |
+| `02_Curriculum/` | **已有內容** | `Book-01-Curriculum.md`（現行基準） |
 | `03_Narrative/`、`04_Instructional-Design/`、`05_Book-01/`、`06_Book-02/`、`07_Quality-Assurance/`、`08_Pilot-Teaching/`、`09_Publishing/`、`10_Knowledge-Base/`、`assets/`、`outputs/`、`templates/`、`tools/` | 空資料夾 | — |
+| `skills/` | **已有內容** | 74 套已安裝技能 |
+| `graft/.cache/` | Agent 工具快取（非專案成果，已 `.gitignore`） | 存在 |
+
+> **註**：`01_Research/架構.md` 為舊規劃文件，已停止作為正式權威來源，保留作為歷史參考（見 Baseline v1.0 §6）。
 
 另有 `graft/.cache/`（agent 工具快取，非專案成果，已列入 `.gitignore`）。
 
@@ -116,6 +120,7 @@ updated: 2026-12-08
 | 2026-12-08 | G-003 / G-004 | 統一文件路徑：README、Project-Charter、plan、AGENTS、CLAUDE 修正為編號資料夾路徑（`02_Curriculum/Book-01-Curriculum.md`、`00_Governance/` 等） |
 | 2026-12-08 | G-008 | Git 初始化完成，提交 `7758f0f`；`.gitignore` 生效，排除機密、學生資料、AI 快取、生成產物 |
 | 2026-12-08 | RM-001～RM-008 | **Phase 2.1 研究修正階段完成**：八份修正報告（RM-001～RM-008）已交付 `01_Research/remediation/`；依 RV-001～RV-008 審查結果逐項修正，包含書目修正、因果降級、參數標記、固定門檻撤回、Evidence-to-Design Matrix 補建、評量邏輯修正、來源分級與定位修正 | 
+| 2026-12-08 | Baseline v1.0 核准 | 主責者核准 Project Documentation Baseline v1.0：凍結 35 份核心文件清單、確認編號資料夾結構、確認 Phase 3 僅含 RS-001～RS-003 三項交付物、確認四類 Design Recommendations 併入 RS-003、確認 P-007/P-013/P-014 狀態 | `Project-Documentation-Baseline.md` v1.0、`Progress.md`、`Decision-Log.md`、`AGENTS.md`、`plan.md`、`README.md` |
 
 ## T-001 交付與下一工單
 
@@ -149,23 +154,19 @@ T-001 治理文件與路由已交付，待主責者驗收。詳見 [盤點與變
 | QA-RS-001 | 獨立品質審查（非原作者），檢核 11 項品質門檻 | 不通過退回修正；確定性腳本驗證 CSV/BibTeX/EV-ID/11欄 |
 | DG-001 | 彙整待主責者裁決之設計決策（12 欄位，狀態 Pending） | 不修改 Decision-Log.md 或批准任何決策 |
 
-## RM-001～RM-008 交付與下一階段
+## Baseline v1.0 核准與 Phase 3 研究整合準備
 
-**RM-001～RM-008** 八份研究修正報告已交付 `01_Research/remediation/`，待主責者驗收。修正摘要：
-- **RM-001（R-001）**：Ellis 歸因修正、EGP 網址統一、補充 IP/VIE 反面觀點、十步驟流程標記 Design Hypothesis
-- **RM-002（R-002）**：全面駁回錯誤課程分析、保留 6 筆核心語言學理論、排除 30 筆低可信度來源、重排建議標記 Rejected
-- **RM-003（R-003）**：三種讀者定位保留、N+0/MLT 參數標記 Design Hypothesis、診斷門檻待校準、CEEC 詞表列待決
-- **RM-004（R-004）**：重建 10 筆核心 References、剔除 75 筆低可信度來源、補充 3 項反面證據、降級過度因果推論
-- **RM-005（R-005）**：七階段翻譯任務保留標記 Design Hypothesis、四維度譯法原則確認對齊 D-009、遷移證據缺口記錄
-- **RM-006（R-006）**：R-001/R-006 雙流程整合為 9 步驟核心、區分直接/間接證據（L1–L8）、參數標記 Design Hypothesis
-- **RM-007（R-007）**：撤回所有固定權重/門檻/時間、修正 Brown/ATA/Cizek 外推錯誤、補建 Evidence-to-Design Matrix (E1–E7) 與 APA 7 References、依 D-009 修正評量邏輯
-- **RM-008（R-008）**：Huffman 年份修正、Oxford Impact 與獨立實證分開、109 筆來源分級、定位修正為 Design Patterns、保留法遵紅線
+**Baseline v1.0（2026-12-08 主責者核准）**已確認：
+- 35 份核心文件清單凍結（不得擴張）
+- 編號資料夾結構正式生效（P-007 完成）
+- Phase 3 僅含 RS-001 Evidence Matrix、RS-002 Bibliography、RS-003 Research Synthesis 三項交付物
+- 四類 Design Recommendations（課程、敘事、教學、評量）併入 RS-003 Research-Synthesis.md，不再獨立維護
+- P-007 路徑一致性完成、P-013 Roadmap 保留空白、P-014 tickets 待工單量增加再建
 
 | 工單 | 可立即執行的工作 | 驗收及停止點 |
 |---|---|---|
 | RS-001 Evidence Matrix | 整合八份審查與原始報告，建立統一 `EV-xxx` 證據矩陣（18 欄 CSV） | 合併重複、保留衝突、不將未查證標為已確認、AI 推論不混入 Key_Finding |
 | RS-002 Bibliography | 合併去重八份報告參考文獻，建立正規化 BibTeX | 書目去重、DOI 正規化、Citation Key 統一、BibTeX 語法驗證通過 |
-| RS-003 Research Synthesis | 跨研究證據綜整，六層論述分離（實證／理論／解讀／設計啟示／設計建議／待驗證） | 重要論述皆附 `EV-xxx`；整合衝突與互補、非摘要串接 |
-| RS-004～RS-007 Design Recommendations | 依 RS-003 轉化四領域設計建議（統一 11 欄位，初始狀態 Proposed） | 無直接實證者標 Design Hypothesis；不擅改 32 章基準 |
+| RS-003 Research Synthesis | 跨研究證據綜整，六層論述分離（實證／理論／解讀／設計啟示／設計建議／待驗證），四類 Design Recommendations 併入 | 重要論述皆附 `EV-xxx`；整合衝突與互補、非摘要串接；Curriculum/Narrative/Instructional/Assessment 四類建議納入同一文件 |
 | QA-RS-001 | 獨立品質審查（非原作者），檢核 11 項品質門檻 | 不通過退回修正；確定性腳本驗證 CSV/BibTeX/EV-ID/11欄 |
 | DG-001 | 彙整待主責者裁決之設計決策（12 欄位，狀態 Pending） | 不修改 Decision-Log.md 或批准任何決策 |
