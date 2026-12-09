@@ -11,7 +11,7 @@
 | 環境 | 建議擔任的角色 | 代表交付物 |
 | --- | --- | --- |
 | Gemini Deep Research（網頁產品） | 文獻與教材調查 | `Curriculum-Framework.md`、`Instructional-Design-Framework.md` 的研究底稿 |
-| Gemini CLI | 研究整理、證據矩陣、引用查核、第二意見審查 | `01_Research/` 下的研究筆記、`Evidence-Matrix.md`、`Bibliography.bib` |
+| Gemini CLI | 研究整理、證據矩陣、引用查核、第二意見審查 | `01_Research/` 下的研究筆記、`Evidence-Matrix.csv`、`Bibliography.bib` |
 
 Gemini 的研究成果是設計的**證據輸入**，不是設計決策。課程架構、故事設定與評量規則仍依 `AGENTS.md` 第 8.2 節由主責者決定。
 

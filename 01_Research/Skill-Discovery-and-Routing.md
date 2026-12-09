@@ -2,12 +2,14 @@
 title: "SK-001｜研究階段技能盤點、路由與工單規格"
 task_id: "SK-001"
 status: "AI 建議，待主責者驗收"
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 
 > **更新紀錄（2026-12-08）**：修正 §1「既有審查成果」與 §3 工單表中 `RV-001`～`RV-008` 狀態，反映八份獨立審查報告已完成交付，待主責者驗收。
 >
 > **更新紀錄（2026-12-08，Phase 2.1 完成）**：§3 工單表中 `RM-001`～`RM-008` 狀態更新為「已完成（待主責者驗收）」；八份修正報告已交付 `01_Research/remediation/`；Phase 2.1 完成，停止等待主責者確認，不進入 Phase 3。
+>
+> **更新紀錄（2026-12-09，Phase 3 & QA-RS-001 完成）**：§3 工單表中 `RS-001`～`RS-003`、`QA-RS-001` 與 `DG-001` 更新為「已完成（待主責者驗收）」；三項交付物已重建並通過獨立審查 11 項品質門檻，停待主責者驗收與裁決。
 
 # SK-001｜研究階段技能盤點、路由與工單規格
 
@@ -73,12 +75,8 @@ updated: 2026-12-08
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | `SK-001` | 盤點全域／Hermes／專案技能並建立路由 | Research Orchestrator (`ORCH`) | 無 | `AGENTS.md`、`skills/SKILL-REGISTRY.md`、全域與 Hermes 技能目錄 | 技能盤點與路由規範 | `task-observer` | `01_Research/Skill-Discovery-and-Routing.md` | 實讀候選 `SKILL.md`；不虛構安裝狀態；零未授權安裝 | $0 外部 API | 已完成（待驗收） |
 | `RV-001`～`RV-008` | 獨立審查 R-001～R-008 之引用真實性、結論一致性、方法強度、台灣 EFL 適用性與 Protocol 合規度 | Research Reviewer (`RES`) | `SK-001` | `01_Research/reports/R-001`～`R-008`、`Research-Protocol.md`、`02_Curriculum/Book-01-Curriculum.md`、`Decision-Log.md` | `tw-edu-citation-checker`、`ai-output-critical-audit-designer` | `literature-search-openalex`、`source-credibility-evaluation-protocol`、`ai-hallucination-fact-check-protocol`、OpenAlex/Crossref API | `01_Research/reviews/RV-001-Review.md`～`RV-008-Review.md` | 每筆核心證據標記 Verified / Partially Verified / Unverified / Contradicted；區分書目核實與結論核實；明記全文取得限制 | 僅免費學術 API | **已完成（待主責者驗收）** |
-| `RS-001` | 整合八份研究與審查結果為統一證據矩陣 | Evidence Integrator (`RES`) | `RV-001`～`RV-008` | `RV-001`～`RV-008`、`R-001`～`R-008`、`Research-Protocol.md` | `tw-edu-citation-checker` + Evidence Mapping 規範 | Python `csv` 確定性驗證腳本 | `01_Research/evidence/Evidence-Matrix.csv` | 18 欄完整、統一 `EV-xxx` ID、合併重複、保留衝突、不將未查證標為已確認、AI 推論不混入 `Key_Finding` | $0 外部 API | 待執行 |
-| `RS-002` | 合併去重八份報告參考文獻並建立正規化 BibTeX | Evidence Integrator (`RES`) | `RV-001`～`RV-008` | `RV-001`～`RV-008`、OpenAlex/Crossref 驗證紀錄 | `tw-edu-citation-checker` + Python BibTeX 確定性驗證 | `literature-search-openalex` | `01_Research/evidence/Bibliography.bib` | 書目去重、DOI 正規化、Citation Key 統一、BibTeX 語法通過腳本檢查、無虛構書目 | $0 外部 API | 待執行 |
-| `RS-003` | 跨研究證據綜整與六層論述分離，四類設計建議併入 | Research Synthesizer (`RES`/`CUR`) | `RS-001`、`RS-002` | `Evidence-Matrix.csv`、`Bibliography.bib`、`RV-001`～`RV-008` | Research Synthesis 規範、`ai-output-critical-audit-designer` | `content-editing` | `01_Research/synthesis/Research-Synthesis.md` | 明確區分 6 層論述；重要論述皆附 `EV-xxx`；整合衝突與互補，非摘要串接；包含四類 Design Recommendations（課程、敘事、教學、評量） | 模型推理 | 待執行 |
-
-
-
-
-| `QA-RS-001` | 獨立品質審查與自動化格式／引用稽核 | QA Reviewer（獨立 `reviewer` Subagent） | `RS-003` | 所有 `RV-*`、`evidence/*`、`synthesis/*`、`Project-Charter.md`、`Research-Protocol.md`、`Decision-Log.md` | 獨立 `reviewer` Subagent + `ai-output-critical-audit-designer` | 確定性 Python 稽核腳本（CSV/BibTeX/EV-ID/11欄檢查） | `01_Research/reviews/Research-QA-Report.md` | 非原作者獨立執行；檢核 11 項品質門檻；不通過則退回修正並重驗 | 模型推理（$0 外部 API） | 待執行 |
-| `DG-001` | 彙整待專案主責者裁決之設計決策 | Research Orchestrator (`ORCH`) | `QA-RS-001` | `Research-Synthesis.md`、`Research-QA-Report.md`、`Decision-Log.md` | Decision Analysis 規範 | `content-editing` | `01_Research/synthesis/Pending-Design-Decisions.md` | 每項含 12 欄位、狀態 `Pending`；不修改 `Decision-Log.md` 或批准任何決策 | 模型推理 | 待執行 |
+| `RS-001` | 整合八份研究與審查結果為統一證據矩陣 | Evidence Integrator (`RES`) | R、RV、RM 各八份 | R、RV、RM 三組報告、`Research-Protocol.md` | `tw-edu-citation-checker` + Evidence Mapping 規範 | Python `csv` 確定性驗證腳本 | `01_Research/evidence/Evidence-Matrix.csv` | 18 欄完整、統一 `EV-xxx` ID、合併重複、保留衝突、不將未查證標為已確認、AI 推論不混入 `Key_Finding` | $0 外部 API | **已完成（待主責者驗收）** |
+| `RS-002` | 合併去重八份報告參考文獻並建立正規化 BibTeX | Evidence Integrator (`RES`) | R、RV、RM 各八份 | R、RV、RM 三組報告、OpenAlex/Crossref 驗證紀錄 | `tw-edu-citation-checker` + Python BibTeX 確定性驗證 | `literature-search-openalex` | `01_Research/evidence/Bibliography.bib` | 書目去重、DOI 正規化、Citation Key 統一、BibTeX 語法通過腳本檢查、無虛構書目 | $0 外部 API | **已完成（待主責者驗收）** |
+| `RS-003` | 跨研究證據綜整與六層論述分離，四類設計建議併入 | Research Synthesizer (`RES`/`CUR`) | `RS-001`、`RS-002` | `Evidence-Matrix.csv`、`Bibliography.bib`、R／RV／RM 三組報告 | Research Synthesis 規範、`ai-output-critical-audit-designer` | `content-editing` | `01_Research/synthesis/Research-Synthesis.md` | 明確區分 6 層論述；重要論述皆附 `EV-xxx`；整合衝突與互補，非摘要串接；包含四類 Design Recommendations（課程、敘事、教學、評量） | 模型推理 | **已完成（待主責者驗收）** |
+| `QA-RS-001` | 獨立品質審查與自動化格式／引用稽核 | QA Reviewer（獨立 `reviewer` Subagent） | `RS-003` | 全部 R／RV／RM、`evidence/*`、`synthesis/*`、`Project-Charter.md`、`Research-Protocol.md`、`Decision-Log.md` | 獨立 `reviewer` Subagent + `ai-output-critical-audit-designer` | 確定性 Python 稽核腳本（CSV/BibTeX/EV-ID/11欄檢查） | `Research-Synthesis.md` 及 `00_Governance/Progress.md` 內的審查紀錄 | 非原作者獨立執行；檢核 11 項品質門檻；不通過則退回修正並重驗 | 模型推理（$0 外部 API） | **已完成（待主責者驗收）** |
+| `DG-001` | 彙整待專案主責者裁決之設計決策 | Research Orchestrator (`ORCH`) | `QA-RS-001` | `Research-Synthesis.md` 內的獨立審查紀錄、`Decision-Log.md` | Decision Analysis 規範 | `content-editing` | `00_Governance/Decision-Log.md` | 每項含 12 欄位、狀態 `Pending`；沿用既有 P-ID，交主責者裁決 | 模型推理 | **已完成（待主責者驗收）** |
