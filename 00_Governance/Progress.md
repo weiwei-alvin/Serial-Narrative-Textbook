@@ -12,22 +12,22 @@ updated: 2026-12-13
 
 | 項目 | 狀態 |
 | --- | --- |
-| 目前階段 | **階段 0「確立範圍」進行中（`plan.md` §1）<br>研究驗證（RV-001～RV-008）與研究修正（RM-001～RM-008）已完成<br>文件基準已核准（Baseline v1.0，2026-12-08）<br>Phase 3 研究整合（RS-001～RS-003）已完成交付並通過 `QA-RS-001` 獨立審查；`DG-001` 待決事項已於 2026-12-11 由主責者逐項裁決（見下「DG-001 裁決摘要」），Phase 3 形式驗收紀錄仍待補；未自動進入下一階段** |
+| 目前階段 | **階段 0「確立範圍」進行中（`plan.md` §1）<br>研究驗證（RV-001～RV-008）與研究修正（RM-001～RM-008）已完成<br>文件基準已核准（Baseline v1.0，2026-12-08）<br>Phase 3 研究整合（RS-001～RS-003）已完成交付並通過 `QA-RS-001` 獨立審查；`DG-001` 待決事項已於 2026-12-11 由主責者逐項裁決（見下「DG-001 裁決摘要」），Phase 3 形式驗收紀錄仍待補；Story Bible 已於 2026-12-13 逐項裁決入庫；章節模板與術語表草案已於 2026-12-13 入庫，待主責者批改；未自動進入下一階段** |
 | 已產出的教材內容 | 正式章稿、故事稿及解答均未開始；已有第一冊課程基準 |
-| 主要阻擋 | `P-004` 故事框架已於 2026-12-12 確立（福爾摩斯改編、維多利亞倫敦原味版、青年福爾摩斯與青年華生、倫敦為主、莫里亞蒂式對手暗線雙冊收束），階段 0 主要阻擋解除；`P-002` 讀者定位已於 2026-12-08 全部確立（`V-001` 已於 2026-12-07 解除）；`DG-001` 已裁決，Phase 3 形式驗收紀錄待補；Story Bible 已於 2026-12-13 逐項裁決入庫（`03_Narrative/Story-Bible.md`）；下一步為章節模板與術語表 |
+| 主要阻擋 | `P-004` 故事框架已於 2026-12-12 確立（福爾摩斯改編、維多利亞倫敦原味版、青年福爾摩斯與青年華生、倫敦為主、莫里亞蒂式對手暗線雙冊收束），階段 0 主要阻擋解除；`P-002` 讀者定位已於 2026-12-08 全部確立（`V-001` 已於 2026-12-07 解除）；`DG-001` 已裁決，Phase 3 形式驗收紀錄待補；Story Bible 已於 2026-12-13 逐項裁決入庫（`03_Narrative/Story-Bible.md`）；章節模板與術語表草案已入庫但未經主責者批改，下一步為逐項審定模板 T-01～T-10 與術語譯名，之後推進樣章 B01-C03 |
 | 版本控制 | **已初始化 Git（2026-12-08）**，初始提交 `7758f0f`；`outputs/` 正式成品是否入版控待 `P-011` 確認，學生私有資料位置約定 `08_Pilot-Teaching/_private/` |
-| 最後盤點 | **2026-12-12，`P-004` 故事框架經主責者裁決確立；此前 `DG-001` 七組待決事項於 2026-12-11 逐項裁決並同步至 Decision-Log，Phase 3（RS-001～RS-003）重建完成且 `QA-RS-001` 11 項品質門檻全數通過（2026-12-09）** |
+| 最後盤點 | **2026-12-13，同步 README 與本文件至 Git 倉庫實際狀態（本次同步前最新內容提交 `2fb2b59`：章節模板與術語表草案入庫，未經主責者批改）；Story Bible 已於同日逐項裁決入庫，`P-004` 故事框架於 2026-12-12 確立，`DG-001` 於 2026-12-11 裁決完成，Phase 3（RS-001～RS-003）已交付且 `QA-RS-001` 11 項品質門檻全數通過（2026-12-09）** |
 
 ## 2. 階段 0 檢核（對照 `plan.md` §2）
 
-| `plan.md` 項目 | plan 勾選 | 實際狀態（2026-12-07） |
+| `plan.md` 項目 | plan 勾選 | 實際狀態（2026-12-13） |
 | --- | --- | --- |
 | 確立雙冊基本分工 | 已勾選 | 已確立（`D-001`） |
 | 確立中譯英與寫作為核心、連載故事貫穿雙冊 | 已勾選 | 已確立（`D-002`） |
 | 形成第一冊六篇、32 章現行課程架構 | 已勾選 | 現行基準（`D-003`）；基準檔 `Book-01-Curriculum.md` 已提供並核對 32 章 |
-| 建立 `README.md` 與 `plan.md` 初稿 | 已勾選 | 兩檔皆存在；`README.md` 內連結路徑已於 2026-12-08 依 Baseline v1.0 同步修正完成（`P-007` 已完成） |
+| 建立 `README.md` 與 `plan.md` 初稿 | 已勾選 | 兩檔皆存在；`README.md` 已於 2026-12-13 同步至目前狀態；`plan.md` 內「目前階段／下一步」文字仍停留在較早狀態，待另行同步（不在本次 README／Progress 同步範圍） |
 | 確認主要讀者、程度、先備知識與使用情境 | 已勾選（2026-12-08） | **已完成**：國中以上、A2–B1、有單字基礎但文法觀念弱、動機為升學或自學；對照大考中心詞表；不設課堂版本，以自學為設計前提（`P-002`） |
-| 確認每冊期望能力、預計篇幅與製作限制 | 未勾選 | 未完成（`P-005`、`P-006`） |
+| 確認每冊期望能力、預計篇幅與製作限制 | 未勾選 | **部分裁決**：`P-005` 已定為樣章描述性紀錄後校準、不預設權重與門檻；`P-006` 試教設計已定為樣章單組追蹤，正式試教再決定對照設計。篇幅、題量、資源、時程與出版規格仍待樣章或後續決策校準 |
 | 確認專案總綱及執行計畫，建立 `review/decision-log.md` | 未勾選 | **部分**：決策紀錄已建於 `00_Governance/Decision-Log.md`；總綱（章程 v0.1）與計畫尚未經主責者確認（`P-001`）。不勾選 |
 
 ## 3. 工單狀態
@@ -39,63 +39,69 @@ updated: 2026-12-13
 | RS-002 | Unified Bibliography（統一去重書目重建） | RES (`rs002-bib`) | 已完成並通過 QA-RS-001，待主責者驗收 | `01_Research/evidence/Bibliography.bib`（66 筆唯一條目，66/66 鍵值對齊） | 待主責者正式驗收 |
 | RS-003 | Research Synthesis（跨研究綜整＋四類設計建議） | RES/CUR (`rs003-synthesis`) | 已完成並通過 QA-RS-001，待主責者驗收 | `01_Research/synthesis/Research-Synthesis.md`（六層分離、7 主題、22 項建議） | 待主責者正式驗收（未經試教） |
 | QA-RS-001 | Phase 3 獨立品質審查（11 項品質門檻） | QA (`qa-verifier`，獨立非原作者) | 獨立審查通過（11/11 PASS），待主責者驗收 | `01_Research/synthesis/Research-Synthesis.md` §`獨立品質審查紀錄（QA-RS-001）` | 待主責者核可 Phase 3 結案 |
-| DG-001 | 待決設計決策彙整（12 欄裁決表同步） | ORCH / RES | **已裁決（2026-12-11）**；`P-004` 題材本體已於 2026-12-12 裁決確立 | `00_Governance/Decision-Log.md`（§B 狀態欄、Phase 3 裁決表、D 節變更紀錄） | 依裁決推進：章節模板、術語表（`P-012`）、第二冊功能盤點（`P-003`）；Phase 3 形式驗收紀錄待補 |
+| DG-001 | 待決設計決策彙整（12 欄裁決表同步） | ORCH / RES | **已裁決（2026-12-11）**；`P-004` 題材本體已於 2026-12-12 裁決確立 | `00_Governance/Decision-Log.md`（§B 狀態欄、Phase 3 裁決表、D 節變更紀錄） | 章節模板與術語表草案已入庫，待主責者批改；其後推進樣章 B01-C03 與第二冊功能盤點（`P-003`）；Phase 3 形式驗收紀錄待補 |
+| T-002 | 學習者輪廓、先備能力與整體學習成果 | CUR | AI 建議草案，待主責者驗收；未經試教 | `02_Curriculum/Learner-Profile.md` | 主責者驗收；注意檔內 P-001／章程版本敘述與章程、Decision-Log 現況不一致，待一併校正 |
+| — | Story Bible | NAR / ORCH | **已逐項裁決入庫（2026-12-13）** | `03_Narrative/Story-Bible.md` | 第一冊對手姓名待定；第二冊結局再討論 |
+| — | 章節模板 | INS | AI 草案，待主責者批改（2026-12-13 入庫） | `04_Instructional-Design/Chapter-Template.md` | 逐項裁決 T-01～T-10；確認與 Baseline 規劃路徑 `templates/Chapter-Template.md` 的對齊方式 |
+| — | 術語表 | INS / CUR | AI 草案，待主責者批改（2026-12-13 入庫） | `04_Instructional-Design/Terminology.md` | 逐項裁決譯名；依 Baseline 後續併入 `Editorial-Style-Guide.md` |
 
 狀態定義：待製作 → 撰寫中 → 待審查 → 修訂中 → 已驗收；卡在未決事項時另標「阻塞」及原因（`plan.md` §10）。治理工單交付後狀態為「待主責者驗收」。
 
-## 4. 文件盤點（2026-12-07 實際檔案）
+## 4. 文件盤點（2026-12-13，Git 倉庫實際檔案）
 
 ### 4.1 根目錄與治理文件
 
 | 檔案 | 狀態 | 備註 |
 | --- | --- | --- |
-| `README.md` | 存在 | 指向 `00_Governance/Project-Charter.md`、`00_Governance/plan.md`、`02_Curriculum/Book-01-Curriculum.md` 的連結均有效（2026-12-08 核對） |
+| `README.md` | 存在，2026-12-13 同步 | 專案狀態、核心文件狀態、資料夾導覽與開發入口已同步至目前進度 |
 | `02_Curriculum/Book-01-Curriculum.md` | 存在（主責者 2026-12-07 提供） | 第一冊六篇、32 章現行基準；已依 `P-007` 自根目錄移至 `02_Curriculum/`，根目錄無副本；章程內連結已同步修正（2026-12-08） |
 | `.ignore` | 存在（主責者新增） | 讓搜尋工具仍可讀取 `graft/` 內容；不影響版控 |
 | `AGENTS.md` | 存在，T-001 完善 | 跨 agent 共用規範 |
 | `CLAUDE.md` | 存在，T-001 建立 | Claude 補充規範 |
 | `GEMINI.md` | 存在，T-001 建立 | Gemini 補充規範 |
-| `.gitignore` | 存在，T-001 建立 | Git 未初始化前不生效 |
-| `所序文檔.md` | 存在 | 文件×AI×技能對照建議與技能來源清單；屬參考資料，未經確認 |
-| `00_Governance/Project-Charter.md` | 存在 | v0.1 草案，待確認（`P-001`）；本次未修改 |
-| `00_Governance/plan.md` | 存在 | 本次未修改 |
-| `00_Governance/Roadmap.md` | **空白（0 位元組）** | 用途待定（`P-013`） |
-| `00_Governance/結構圖.md` | 存在 | 規劃中的資料夾結構；第 139 行後截斷（`V-005`） |
+| `.gitignore` | 存在，T-001 建立 | Git 已初始化，忽略規則生效 |
+| `所序文檔.md` | 不在 Git 倉庫 | 早期本機盤點曾記錄；屬參考資料，未經確認，不列為已入庫成果 |
+| `00_Governance/Project-Charter.md` | 存在 | v0.1 草案，待確認（`P-001`） |
+| `00_Governance/plan.md` | 存在 | 現行執行計畫；檔內目前階段／下一步文字待另行同步 |
+| `00_Governance/Roadmap.md` | **空白（0 位元組）** | 依 `P-013` 保留為未來里程碑摘要位置，不合併、不刪除 |
+| `00_Governance/結構圖.md` | 不在 Git 倉庫 | 早期本機盤點曾記錄且內容截斷（`V-005`）；不列為已入庫成果 |
 | `00_Governance/Agent-Roles.md` | 存在，T-001 建立 | AI 建議，待確認（`P-009`） |
-| `00_Governance/Decision-Log.md` | 存在，T-001 建立 | — |
-| `00_Governance/Progress.md` | 存在，T-001 建立 | 本文件 |
+| `00_Governance/Decision-Log.md` | 存在，持續更新 | 已記錄至 2026-12-13 Story Bible 裁決 |
+| `00_Governance/Progress.md` | 存在，持續更新 | 本文件；2026-12-13 同步 |
 | `00_Governance/Risk-Register.md` | 存在，T-001 建立 | — |
-| `skills/catalogue.md` | 存在 | 需求清單；任務對照已建立於 skills/SKILL-ROUTING.md |
+| `skills/catalogue.md` | 存在 | 需求清單；任務對照已建立於 `skills/SKILL-ROUTING.md` |
+| `00_Governance/T-001-Audit.md` | 存在 | T-001 工單報告與逐檔清單 |
 
-`結構圖.md` 列出但尚未建立的治理檔案：`Milestones.md`、`Requirements.md`、`tickets/`（`P-014`）。
+早期規劃提及但尚未建立的治理檔案：`Milestones.md`、`Requirements.md`、`tickets/`（`P-014`）。
 
 ### 4.2 內容資料夾（依 Baseline v1.0 核准結構）
 
-| 資料夾 | 狀態 | 實際內容（2026-12-09） |
+| 資料夾 | 狀態 | 實際內容（2026-12-13） |
 | --- | --- | --- |
 | `01_Research/` | **已有內容** | `reports/` 8 份研究報告、`reviews/` 8 份審查報告、`remediation/` 8 份修正報告、`evidence/Evidence-Matrix.csv`（66 列 `EV-001`–`EV-066`）、`evidence/Bibliography.bib`（66 筆）、`synthesis/Research-Synthesis.md`（含 4 類 22 項建議與 QA-RS-001 紀錄）、`Research-Protocol.md`、`Skill-Discovery-and-Routing.md`、`citations-ledger.json` |
-| `02_Curriculum/` | **已有內容** | `Book-01-Curriculum.md`（現行基準） |
-| `03_Narrative/`、`04_Instructional-Design/`、`05_Book-01/`、`06_Book-02/`、`07_Quality-Assurance/`、`08_Pilot-Teaching/`、`09_Publishing/`、`10_Knowledge-Base/`、`assets/`、`outputs/`、`templates/`、`tools/` | 空資料夾 | — |
+| `02_Curriculum/` | **已有內容** | `Book-01-Curriculum.md`（現行基準）、`Learner-Profile.md`（AI 建議草案，待主責者驗收） |
+| `03_Narrative/` | **已有內容** | `Story-Bible.md`（已逐項裁決入庫；第二冊結局與第一冊對手姓名待定） |
+| `04_Instructional-Design/` | **已有草案** | `Chapter-Template.md`、`Terminology.md`（均為 AI 草案，待主責者批改） |
+| `05_Book-01/`、`06_Book-02/`、`07_Quality-Assurance/`、`08_Pilot-Teaching/`、`09_Publishing/`、`10_Knowledge-Base/`、`assets/`、`output/`、`templates/`、`tools/` | 規劃中 | 尚未建立於 Git 倉庫；本機空資料夾不入版控，不列為已交付成果 |
 | `skills/` | **已有內容** | 74 套已安裝技能 |
-| `graft/.cache/` | Agent 工具快取（非專案成果，已 `.gitignore`） | 存在 |
 
-> **註**：`01_Research/架構.md` 為舊規劃文件，已停止作為正式權威來源，保留作為歷史參考（見 Baseline v1.0 §6）。
-
-另有 `graft/.cache/`（agent 工具快取，非專案成果，已列入 `.gitignore`）。
+> **註**：`01_Research/架構.md` 為舊規劃文件，已停止作為正式權威來源，且不在目前 Git 倉庫中（見 Baseline v1.0 §6）。
 
 ### 4.3 尚不存在的基準文件（被既有文件引用，依 Baseline §1、§2）
 
 | 文件 | 引用處 | 狀態 |
 | --- | --- | --- |
-| `Book-02-Curriculum.md` | README、章程、`plan.md` | 待建立（階段 1） |
-| `04_Instructional-Design/Instructional-Design-Framework.md`、`templates/Chapter-Template.md` | `plan.md`、`AGENTS.md` | 待建立（階段 1、3） |
-| `03_Narrative/Story-Bible.md`、`03_Narrative/Plot-Outline.md`、`03_Narrative/Chapter-Story-Mapping.csv` | `plan.md`、`AGENTS.md` | 待建立（階段 2） |
+| `02_Curriculum/Book-02-Curriculum.md` | README、章程、`plan.md` | 待建立（先依 `P-003` 做跨冊功能盤點與映射） |
+| `04_Instructional-Design/Instructional-Design-Framework.md`、`04_Instructional-Design/Assessment-Framework.md`、`04_Instructional-Design/Editorial-Style-Guide.md` | Baseline、`plan.md`、`AGENTS.md` | 待建立 |
+| `templates/Chapter-Template.md` | Baseline、`plan.md`、`AGENTS.md` | Baseline 規劃路徑尚未建立；目前草案在 `04_Instructional-Design/Chapter-Template.md`，待主責者批改並對齊位置 |
+| `03_Narrative/Plot-Outline.md`、`03_Narrative/Chapter-Story-Mapping.csv` | Baseline、`plan.md`、`AGENTS.md` | 待建立（Story Bible 已含 32 章案件對映，獨立文件仍待建立） |
+| `07_Quality-Assurance/QA-Framework.md`、`08_Pilot-Teaching/Pilot-Protocol.md`、`08_Pilot-Teaching/Pilot-Evaluation.md`、`09_Publishing/Publishing-Guide.md` | Baseline | 待建立 |
 
 ## 5. 章節進度
 
 | ID | 教學設計 | 劇情 | 教材 | 解答 | 審查 | 狀態 | 問題／下一步 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| B01-C03 | 待定 | 待定 | 未開始 | 未開始 | 未開始 | 阻塞 | 課程章名已核對（先備：C01、C02）；讀者定位已確立（`P-002`，A2–B1）；故事框架已確立（`P-004`，2026-12-12）；Story Bible 場景細節已裁決（2026-12-13）；仍需章節模板；先完成樣章先備規格 |
+| B01-C03 | 模板草案待審 | Story Bible 場景已裁決 | 未開始 | 未開始 | 未開始 | 阻塞 | 課程章名已核對（先備：C01、C02）；讀者定位已確立（`P-002`，A2–B1）；故事框架已確立（`P-004`，2026-12-12）；Story Bible 場景細節已裁決（2026-12-13）；章節模板與術語表草案已入庫，待主責者逐項審定後製作樣章 |
 
 其餘章節均未開始；第一冊批次表見 `plan.md` §6（全部「待製作」）。
 
@@ -127,11 +133,16 @@ updated: 2026-12-13
 | 2026-12-08 | RM-001～RM-008 | **Phase 2.1 研究修正階段完成**：八份修正報告（RM-001～RM-008）已交付 `01_Research/remediation/`；依 RV-001～RV-008 審查結果逐項修正，包含書目修正、因果降級、參數標記、固定門檻撤回、Evidence-to-Design Matrix 補建、評量邏輯修正、來源分級與定位修正 | 
 | 2026-12-08 | Baseline v1.0 核准 | 主責者核准 Project Documentation Baseline v1.0：凍結 35 份核心文件清單、確認編號資料夾結構、確認 Phase 3 僅含 RS-001～RS-003 三項交付物、確認四類 Design Recommendations 併入 RS-003、確認 P-007/P-013/P-014 狀態 |
 | 2026-12-09 | RS-001～RS-003 / QA-RS-001 / DG-001 | **Phase 3 研究整合重建交付與獨立審查通過**：`Evidence-Matrix.csv`（66 列）、`Bibliography.bib`（66 筆）與 `Research-Synthesis.md`（六層論述分離、7 大跨研究主題、4 類 22 項設計建議、11 項已駁回清單、7 項差異稽核）從零重建完成，並經獨立非原作者 `qa-verifier` 完成 2 輪審查（11/11 品質門檻 PASS）；同步更新 `Decision-Log.md` Phase 3 12 欄表、`V-008`、`Skill-Discovery-and-Routing.md` 與本進度檔，停待主責者正式驗收與裁決 |
+| 2026-12-10 | T-002 | `Learner-Profile.md` 入庫：學習者輪廓、先備能力與整體學習成果 AI 建議草案，待主責者驗收；未經試教 |
 | 2026-12-11 | DG-001 | **主責者逐項裁決完成**：`P-015` 四級證據強度分級正式採用（定義補入 Research-Protocol）；`P-016` 保留教師版名稱、模板註明自學者；`P-012` 美式拼寫＋台灣繁體術語表；`P-003` 第二冊功能盤點驅動；`P-005` 樣章描述性紀錄後校準；`P-006` 樣章單組追蹤、正式試教再定對照設計；`P-008` 每章局部收束＋第一冊階段收束、第二冊完結。`P-004` 題材仍待 brainstorming；詳見 Decision-Log D 節 |
+| 2026-12-12 | P-004 | **故事框架確立**：福爾摩斯改編、維多利亞倫敦原味版、青年福爾摩斯與青年華生、莫里亞蒂式對手暗線雙冊收束；階段 0 主要阻擋解除 |
+| 2026-12-13 | Story Bible | 主責者逐項裁決 Story Bible 並入庫 `03_Narrative/Story-Bible.md`；第二冊結局再討論，第一冊對手另創姓名待定 |
+| 2026-12-13 | 章節模板／術語表 | `Chapter-Template.md` 與 `Terminology.md` AI 草案入庫 `04_Instructional-Design/`，均未經主責者批改；下一步逐項審定模板 T-01～T-10 與術語譯名 |
+| 2026-12-13 | README／Progress 同步 | 同步 README 專案狀態、核心文件狀態、資料夾導覽與開發入口，並更新本文件目前位置、工單、文件盤點、章節進度與更新紀錄至 Git 倉庫實際狀態；未變更任何已裁決事項，未將待審草案標為已驗收 |
 
 ## T-001 交付與下一工單
 
-T-001 治理文件與路由已交付，待主責者驗收。詳見 [盤點與變更清單](T-001-Audit.md) 及 [驗收結果](Acceptance-Criteria.md)。三個 CLI 通過探索對照測試；Codex、Claude 完成專案讀檔，Gemini 帳戶資格阻擋模型測試。doc-coauthoring 授權待釐清。專案仍在階段 0，章程核定、讀者定位及題材決策依 Decision-Log 追蹤。
+T-001 治理文件與路由已交付，待主責者驗收。詳見 [盤點與變更清單](T-001-Audit.md) 及 [驗收結果](Acceptance-Criteria.md)。三個 CLI 通過探索對照測試；Codex、Claude 完成專案讀檔，Gemini 帳戶資格阻擋模型測試。doc-coauthoring 授權待釐清。專案仍在階段 0；讀者定位與故事題材其後已分別於 2026-12-08、2026-12-12 確立，章程核定（`P-001`）仍依 Decision-Log 追蹤。
 
 | 工單 | 可立即執行的工作 | 驗收及停止點 |
 |---|---|---|
@@ -191,4 +202,4 @@ T-001 治理文件與路由已交付，待主責者驗收。詳見 [盤點與變
 - `P-005`：樣章不預設評分權重與精熟門檻，四維度描述性紀錄後由主責者校準。
 - `P-006`：樣章單組縱向追蹤、不推因果；正式試教再依同意與人力決定對照設計。
 - `P-008`：每章局部收束＋主線伏筆，第一冊階段性收束、第二冊完結；必要劇情資訊全留學生版正文，不以答題正確解鎖。
-- `P-004`：故事框架已於 2026-12-12 確立——改編自福爾摩斯、維多利亞倫敦原味版（貝克街 221B 為據點，偶爾近郊與鄉間莊園）、青年福爾摩斯與青年華生（二十多歲）、莫里亞蒂式對手暗線貫穿雙冊（第一冊只留影子、冊末首次正面交鋒，第二冊完結），人物成長為副線。階段 0 主要阻擋解除，Story Bible 已於 2026-12-13 逐項裁決入庫（原著內容可保留、語言 B1–B2、第一冊對手另創姓名、32 章對映表核准；第二冊結局再討論），下一步為章節模板（樣章 B01-C03 先備）。
+- `P-004`：故事框架已於 2026-12-12 確立——改編自福爾摩斯、維多利亞倫敦原味版（貝克街 221B 為據點，偶爾近郊與鄉間莊園）、青年福爾摩斯與青年華生（二十多歲）、莫里亞蒂式對手暗線貫穿雙冊（第一冊只留影子、冊末首次正面交鋒，第二冊完結），人物成長為副線。階段 0 主要阻擋解除，Story Bible 已於 2026-12-13 逐項裁決入庫（原著內容可保留、語言 B1–B2、第一冊對手另創姓名、32 章對映表核准；第二冊結局再討論），章節模板與術語表草案已於 2026-12-13 入庫，待主責者批改後推進樣章 B01-C03。
