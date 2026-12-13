@@ -15,7 +15,7 @@
 
 - **目前階段**：階段 0「確立範圍」與教材設計階段；研究整合與主要設計決策已完成，正在樣章製作前的最後審批。正式章稿、故事正文及解答均未開始。
 - **已完成**：雙冊定位、第一冊六篇 32 章課程基準、讀者定位（`P-002`）、8 份研究報告／8 份審查報告／8 份修正報告、Phase 3 研究整合（RS-001～RS-003，`QA-RS-001` 11/11 通過）、`DG-001` 設計決策裁決、故事框架（`P-004`）及 Story Bible 逐項裁決入庫。
-- **待審批**：章節模板草案（待裁決 T-01～T-10）與術語表草案均已入庫，但尚未經主責者批改；審定後推進優先樣章 B01-C03〈五大句型與動詞類型〉。
+- **下一步**：章節模板 T-01～T-10 與術語譯名已於 2026-12-13 裁決（Decision-Log `D-011`），可開始製作優先樣章 B01-C03〈五大句型與動詞類型〉學生版、解答檔與 QA 三檔；篇幅與鷹架密度等參數待試讀校準。
 - **其他待辦**：Phase 3 形式驗收紀錄待補；專案章程仍為 v0.1 草案（`P-001`）；第一冊對手姓名與第二冊結局待定；第二冊正式目錄待功能盤點後建立。
 - **版本控制**：Git 倉庫使用 `master` 分支，`.gitignore` 生效；實際進度以 `00_Governance/Progress.md` 為準。
 
@@ -37,8 +37,8 @@
 | 課程 | 學習者輪廓 | `02_Curriculum/Learner-Profile.md` | AI 建議草案，待主責者驗收 |
 | 課程 | 第二冊課程基準 | `02_Curriculum/Book-02-Curriculum.md` | 待建立（先做功能盤點與映射） |
 | 課程 | 教學設計框架 | `04_Instructional-Design/Instructional-Design-Framework.md` | 待建立 |
-| 課程 | 章節模板 | `04_Instructional-Design/Chapter-Template.md` | AI 草案，待主責者批改；Baseline 規劃路徑為 `templates/Chapter-Template.md`，位置待對齊 |
-| 課程 | 術語表 | `04_Instructional-Design/Terminology.md` | AI 草案，待主責者批改；依 Baseline 後續併入編輯風格指南 |
+| 課程 | 章節模板 | `04_Instructional-Design/Chapter-Template.md` | 修訂方向與 T-01～T-10 已核准；Baseline 規劃路徑為 `templates/Chapter-Template.md`，位置待對齊 |
+| 課程 | 術語表 | `04_Instructional-Design/Terminology.md` | 譯名已核准，B01-C03 子集可供樣章；完整表量產前校訂並併入編輯風格指南 |
 | 課程 | 編輯風格指南 | `04_Instructional-Design/Editorial-Style-Guide.md` | 待建立 |
 | 敘事 | 故事設定 | `03_Narrative/Story-Bible.md` | 已逐項裁決入庫（2026-12-13）；第二冊結局與第一冊對手姓名待定 |
 | 敘事 | 劇情大綱 | `03_Narrative/Plot-Outline.md` | 待建立 |
@@ -67,7 +67,7 @@
 | `01_Research/` | 研究報告、審查報告、修正報告、證據矩陣、書目、綜整 | **已有內容** |
 | `02_Curriculum/` | 第一冊現行課程基準、學習者輪廓草案 | **已有內容** |
 | `03_Narrative/` | Story Bible（故事設定、人物、32 章案件對映、伏筆原則） | **已有內容**；Plot Outline 與章節對照 CSV 待建立 |
-| `04_Instructional-Design/` | 章節模板草案、術語表草案 | **已有草案，待主責者批改**；教學設計／評量／編輯風格框架待建立 |
+| `04_Instructional-Design/` | 章節模板、術語表 | **已有內容**；教學設計／評量／編輯風格框架待建立 |
 | `05_Book-01/` | 第一冊教材與解答（Part-01 至 Part-06） | 規劃中，尚未建立於 Git 倉庫 |
 | `06_Book-02/` | 第二冊教材與解答（parts） | 規劃中，尚未建立於 Git 倉庫 |
 | `07_Quality-Assurance/` | QA 框架、審查報告 | 規劃中，尚未建立於 Git 倉庫 |
@@ -93,11 +93,11 @@
 | [Risk-Register.md](00_Governance/Risk-Register.md) | 風險登錄 |
 | [Learner-Profile.md](02_Curriculum/Learner-Profile.md) | 學習者輪廓、先備能力與整體學習成果（草案，待驗收） |
 | [Story-Bible.md](03_Narrative/Story-Bible.md) | 故事設定與 32 章案件對映（已逐項裁決；少數項目待定） |
-| [Chapter-Template.md](04_Instructional-Design/Chapter-Template.md) | 章節模板草案（待主責者批改，含 T-01～T-10 待裁決） |
-| [Terminology.md](04_Instructional-Design/Terminology.md) | 台灣繁體中文術語表草案（待主責者批改） |
+| [Chapter-Template.md](04_Instructional-Design/Chapter-Template.md) | 章節模板（T-01～T-10 已裁決，樣章參數待試讀校準） |
+| [Terminology.md](04_Instructional-Design/Terminology.md) | 台灣繁體中文術語表（譯名已核准） |
 
 ## 開發入口
 
-目前處於樣章製作前的審批階段。研究整合（RS-001～RS-003）與主要設計決策已完成，Story Bible 已裁決入庫；下一步是**逐項審定章節模板 T-01～T-10 與術語譯名**，並補 Phase 3 形式驗收紀錄。模板與術語定案後，以第一冊第 03 章〈五大句型與動詞類型〉（B01-C03）作為優先樣章，驗證後再逐批製作；第二冊則依 `P-003` 先完成跨冊功能盤點與映射，再定正式目錄與章數。
+目前處於樣章製作階段。研究整合（RS-001～RS-003）與主要設計決策已完成，Story Bible、章節模板與術語譯名已裁決；下一步是製作第一冊第 03 章〈五大句型與動詞類型〉（B01-C03）學生版、解答檔與 QA 三檔，並補 Phase 3 形式驗收紀錄。樣章試讀校準後再逐批製作；第二冊則依 `P-003` 先完成跨冊功能盤點與映射，再定正式目錄與章數。
 
 本文件僅供專案導覽；詳細原則與範圍請參閱專案章程，任務狀態及驗收以執行計畫與後續審查紀錄為準。若涉及既有課程或重大設定變更，須經專案主責者確認。
