@@ -20,4 +20,5 @@ code{font-family:monospace;background:#f2f2f2;padding:0 3px}
 
 .chapter-subtitle{font-size:16pt;font-style:italic;color:#6b5320;margin:-.4em 0 .8em}
 
-.chapter-opener-page{display:flex;flex-direction:column;justify-content:center;height:92vh}
+.chapter-opener-page{display:flex;flex-direction:column;height:92vh}
+.chapter-opener-page img{margin:auto 0}
