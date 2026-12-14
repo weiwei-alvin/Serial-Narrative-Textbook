@@ -33,8 +33,8 @@
 | 欄位 | 填寫規格 | 範例 |
 | --- | --- | --- |
 | `chapter_id` | `B01-C{02d}` | `B01-C03` |
-| `title_zh` | 繁體中文章名（依 `Book-01-Curriculum.md` 現行基準） | `五大句型與動詞類型` |
-| `title_en` | 英文章名（美式拼寫） | `Five Sentence Patterns & Verb Types` |
+| `title_zh` | 繁體中文章名，**用故事章節名稱**，不用文法主題名（主責者裁決 2026-12-14）；文法主題放 `grammar_focus` | `第一頁觀察紀錄` |
+| `title_en` | 英文故事章名（美式拼寫） | `The First Page` |
 | `grammar_focus` | 該章核心文法項目（單一主題，對應課綱） | `五大句型、及物/不及物/連綴動詞` |
 | `learner_entry` | 讀者起點等級（`P-002`） | `A2–B1` |
 | `story_language_level` | 本章故事語言難度（Story Bible 目標 B1–B2，逐章記錄） | `B1` |
@@ -201,14 +201,14 @@
 | **拼寫/差異附註** | 美式拼寫是否一致，關鍵英美差異是否有附註？ | 列出殘留拼寫與漏註處 |
 ---
 
-## 6. B01-C03〈五大句型與動詞類型〉套用示範
+## 6. B01-C03〈第一頁觀察紀錄〉套用示範
 
 > **僅示範欄位填法**，故事段只寫場景概要不寫正文。正式撰寫時依模板複製整份結構並填入實內容。
 
 ### 6.1 章首資訊
 ```markdown
 chapter_id: B01-C03
-title_zh: 五大句型與動詞類型
+title_zh: 第一頁觀察紀錄
 title_en: Five Sentence Patterns & Verb Types
 grammar_focus: 五大句型、及物/不及物/連綴動詞
 learner_entry: A2–B1
