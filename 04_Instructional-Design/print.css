@@ -19,3 +19,5 @@ code{font-family:monospace;background:#f2f2f2;padding:0 3px}
 .anno-mark{font-size:8pt;vertical-align:super;line-height:0}
 
 .chapter-subtitle{font-size:16pt;font-style:italic;color:#6b5320;margin:-.4em 0 .8em}
+
+.chapter-opener-page{display:flex;flex-direction:column;justify-content:center;height:92vh}
