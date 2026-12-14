@@ -227,7 +227,7 @@
 ```markdown
 chapter_id: B01-C03
 title_zh: 第一頁觀察紀錄
-title_en: Five Sentence Patterns & Verb Types
+title_en: The First Page
 grammar_focus: 五大句型、及物/不及物/連綴動詞
 learner_entry: A2–B1
 story_language_level: B1
