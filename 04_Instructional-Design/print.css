@@ -17,3 +17,5 @@ code{font-family:monospace;background:#f2f2f2;padding:0 3px}
 .anno-num{display:inline-block;width:2.2em;text-indent:0}
 /* in-text annotation marks: superscript 8pt */
 .anno-mark{font-size:8pt;vertical-align:super;line-height:0}
+
+.chapter-subtitle{font-size:16pt;font-style:italic;color:#6b5320;margin:-.4em 0 .8em}
