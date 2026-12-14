@@ -8,11 +8,11 @@ img{max-width:100%}
 table{border-collapse:collapse;width:100%;margin:1em 0;font-size:10pt}
 th,td{border:1px solid #bbb;padding:6px 8px;text-align:left;vertical-align:top}
 th{background:#eef2f7}
-blockquote{border-left:3px solid #b08d57;background:#faf6ef;margin:1em 0;padding:.6em 1em}
+blockquote{background:#faf6ef;margin:1em 0;padding:.6em 1em}
 code{font-family:monospace;background:#f2f2f2;padding:0 3px}
 /* annotations: hanging indent, aligned number column, continuous background, no gaps */
-.anno-head{font-weight:bold;margin:1em 0 0;border-left:3px solid #b08d57;background:#faf6ef;padding:.4em 0 0 .8em}
-.anno{margin:0;padding:0 0 0 calc(.8em + 2.2em);text-indent:-2.2em;border-left:3px solid #b08d57;background:#faf6ef;line-height:1.6}
+.anno-head{font-weight:bold;margin:1em 0 0;background:#faf6ef;padding:.4em 0 0 .8em}
+.anno{margin:0;padding:0 0 0 calc(.8em + 2.2em);text-indent:-2.2em;background:#faf6ef;line-height:1.6}
 .anno-num{display:inline-block;width:2.2em;text-indent:0}
 /* in-text annotation marks: superscript 8pt */
 .anno-mark{font-size:8pt;vertical-align:super;line-height:0}
