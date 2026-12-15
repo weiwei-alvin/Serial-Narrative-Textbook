@@ -18,87 +18,39 @@ status: draft
 
 ### EX-A 參考標記
 
-| 題號 | 片段 | 層級 | 子句類型 | 說明 |
-| --- | --- | --- | --- | --- |
-| 1 | `TOXINS` | **Word** | — | 單一詞彙，無主詞動詞，標籤功能。 |
-| 2 | `arsenic in wallpaper paste` | **Phrase** | — | 名詞片語，有修飾關係（介系詞片語 `in wallpaper paste` 修飾 `arsenic`），缺少動詞核心。 |
-| 3 | `The landlady keeps the front key` | **Clause** | **Main** | 主詞 `The landlady` ＋ 動詞 `keeps` ＋ 受詞 `the front key`，可獨立成句。 |
-| 4 | `but the back door lock is broken` | **Clause** | **Main** | `but` 為並列連接詞，連接兩個主要子句；本段 `the back door lock is broken` 本身具備主詞動詞且意義完整。 |
-| 5 | `because the rent was reasonable` | **Clause** | **Sub** | 以從屬連接詞 `because` 開頭，有主詞動詞但無法獨立，需依附主要子句。 |
-| 6 | `I will take the rooms` | **Clause** | **Main** | 主詞 `I` ＋ 動詞片語 `will take` ＋ 受詞 `the rooms`，可獨立成句。 |
-| 7 | `when I arrived at 221B` | **Clause** | **Sub** | 以從屬連接詞 `when` 開頭，表時間，需搭配主要子句。 |
-| 8 | `a tall bookshelf against the wall` | **Phrase** | — | 名詞片語，`against the wall` 為介系詞片語修飾 `bookshelf`，無動詞。 |
-| 9 | `Holmes pulled one out` | **Clause** | **Main** | 主詞 `Holmes` ＋ 動詞 `pulled` ＋ 受詞 `one` ＋ 副詞 `out`，可獨立。 |
-| 10 | `The fog pressed against the window` | **Clause** | **Main** | 主詞 `The fog` ＋ 動詞 `pressed` ＋ 介系詞片語 `against the window`，可獨立。 |
+| 題號 | 片段 | 層級 | 子句類型 |
+| --- | --- | --- | --- |
+| 1 | `breakfast` | **Word** | — |
+| 2 | `toast with jam` | **Phrase** | — |
+| 3 | `My brother makes breakfast` | **Clause** | **Main** |
+| 4 | `but the toast is burnt` | **Clause** | **Main** |
+| 5 | `because the bus was late` | **Clause** | **Sub** |
+| 6 | `I will take the train` | **Clause** | **Main** |
+| 7 | `when I got home` | **Clause** | **Sub** |
+| 8 | `a small café near the station` | **Phrase** | — |
+| 9 | `She opened the window` | **Clause** | **Main** |
+| 10 | `The rain stopped at noon` | **Clause** | **Main** |
 
 > **提醒**：`but` 連接的是兩個**主要子句**；`because`、`when` 開頭的是**從屬子句**。片語完全沒有「主詞＋動詞」核心。
 
 ### EX-B 參考答案
 
-#### EX-B-01
-**The label read TOXINS.** (SVO)  
-也可以寫：`The label reads TOXINS.`（若描述當下狀態用現在式；故事敘事慣用過去式 `read`）。
-
-#### EX-B-02
-**arsenic in wallpaper paste** (Phrase)  
-關鍵在於**無動詞**，保持片語層級。
-
-#### EX-B-03
-**Holmes opened the folder.** (SVO，單一主要子句)
-
-#### EX-B-04
-**The landlady keeps the front key.** (Main Clause)  
-也可以寫：`The landlady kept the front key.`（配合敘事過去式）。原筆記為現在式 `keeps`，兩者皆可接受。
-
-#### EX-B-05
-**The back door lock is broken.** (Main Clause)  
-也可以寫：`The back door lock was broken.`（過去式）。
-
-#### EX-B-06
-**Because the rent was reasonable, I decided to share the room.** (Sub + Main)  
-也可以寫：`I decided to share the room because the rent was reasonable.` (Main + Sub)  
-- `Because the rent was reasonable` = 從屬子句  
-- `I decided to share the room` = 主要子句
-
-#### EX-B-07
-**When I moved in, the fog pressed against the window.** (Sub + Main)  
-也可以寫：`The fog pressed against the window when I moved in.` (Main + Sub)  
-- `When I moved in` = 從屬子句（注意過去式 `moved`）  
-- `the fog pressed against the window` = 主要子句
-
-#### EX-B-08
-**Holmes will bring his trunks tomorrow.** (SVO + 時間狀語，單一主要子句)  
-敘事回顧視角也可寫：`Holmes would bring his trunks the next day.`
+1. **The menu reads "coffee."**
+2. **We stayed inside because it was raining.** (Main + Sub)
+3. **When she opened the window, fresh air came in.** (Sub + Main)
+4. **My mother keeps the house key.**
+5. **My phone is broken.**（也可：`My phone broke.`）
+6. **Because it was raining, I took the bus.**
+7. **When I got home, dinner was ready.**
+8. **I will bring my lunch tomorrow.**
 
 ---
 
-### EX-C 自評指引
+### EX-C 翻譯參考譯文（下一章開場）
 
-EX-C 沒有標準答案。先用下面的清單檢查初稿，再看參考範例。
+> The next morning, Holmes arrived with his trunks. (Main) There were more of them than I had expected, and every one was heavy. (Main + Sub) Mrs. Hudson stood at the foot of the stairs and watched us carry them up, one by one. (Main) Holmes opened the first trunk: it was full of books. (Main) The second held bottles and jars. (Main) The third, he would not let me see. (Main) When he finally sat down, the sitting room no longer looked like a sitting room. (Sub + Main)
 
-**結構檢查**
-
-- [ ] 詞數在 60–80 之間（標記 `(Main)`、`(Sub)` 不計入詞數）。
-- [ ] 至少包含 **兩個主要子句** 與 **一個從屬子句**。
-- [ ] 每個目標子句後正確標記 `(Main)` 或 `(Sub)`。
-- [ ] 從屬連接詞使用正確（`because`、`when`、`if`、`that` 等）。
-- [ ] 主要子句能獨立成句、表達完整意思。
-- [ ] 敘事主要使用**過去式**。
-- [ ] 內容僅包含故事已知事實，無臆測結局或新增角色。
-
-**常見問題**
-
-- 從屬子句獨立成句：`Because the rent was reasonable. I took the room.` → 應合併或改為主要子句。
-- 標記錯誤：把 `and` 連接的第二個主要子句標成 `(Sub)`。`and`/`but` 連接的是主要子句。
-- 缺少主要子句：全段只有 `When I arrived... Because...` 卻沒有主要子句。
-- 詞數不足：只寫 40 詞 → 擴充細節（房況、觀察、感受）。
-- 時態混亂：`I move in` / `The fog presses` → 應為 `moved` / `pressed`。
-
-**參考範例（約 70 詞）**
-
-> At noon, we stood outside 221B Baker Street. (Main) Mrs. Hudson showed us the sitting room with two bedrooms, and the rent was reasonable. (Main) I decided to share the rooms because Holmes's filing system was logical. (Main + Sub) His labels were words, his slips were phrases, and his notes were full sentences. (Main) The fog pressed against the window, but the air inside felt clear. (Main) I moved in that night. (Main)
-
-> 範例僅供參考，你的句子可以不同，只要符合題目要求。
+自評重點：過去式一致、每句有主詞動詞、從屬子句不獨立成句、譯文忠實原文。你的譯法可以不同，意思與結構正確即可。這段就是下一章的開場，讀下一章時對照看看。
 
 ---
 
@@ -116,8 +68,7 @@ Draft 2 不需要把每一句都改掉。保留清楚的句子，只修真正有
 
 ### EX-E 參考答案
 
-1. **Arsenic is in wallpaper paste.** (Main Clause / Sentence)  
-   原片語 `arsenic in wallpaper paste` 加上動詞 `is` 成為完整子句，可獨立 → Major。
+1. **The coffee is on the table.** (Main Clause / Sentence)
 
 2. **We stayed inside because the fog was thick.** (Main + Sub)  
    - `We stayed inside` = 主要子句  
